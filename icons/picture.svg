@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Security_Networking" data-name="Security Networking" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c8c8c8;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #464646;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-1" points="157.66 132.57 157.66 133.28 77.54 133.28 106.92 103.9 117.95 92.86 157.66 132.57"/>
+  <polygon class="cls-2" points="157.66 42.72 157.66 132.57 117.95 92.86 106.92 103.9 77.32 74.3 18.34 133.28 18.34 42.72 157.66 42.72"/>
+  <polyline class="cls-2" points="165.66 50.72 165.66 141.28 26.34 141.28"/>
+  <polyline class="cls-2" points="173.66 58.72 173.66 149.28 34.34 149.28"/>
+  <polygon class="cls-1" points="106.92 103.9 77.54 133.28 18.34 133.28 77.32 74.3 106.92 103.9"/>
+  <circle class="cls-1" cx="130" cy="66" r="10"/>
+</svg>
