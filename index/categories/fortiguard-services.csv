@@ -1,0 +1,171 @@
+name,category,file,has_white,keywords
+3cx Supply Chain,FortiGuard Services,3cx-Supply-Chain,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; mobile
+AI Threat Attacks,FortiGuard Services,AI-Threat-Attacks,y,fortiguard; fortiguard labs
+AMP,FortiGuard Services,AMP,y,fortiguard; fortiguard labs
+AV,FortiGuard Services,AV,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Active Exploitation Camera System,FortiGuard Services,Active-Exploitation-Camera-System,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; camera
+Adobe ColdFusion Access,FortiGuard Services,Adobe-ColdFusion-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Adobe ColdFusion Deserialization,FortiGuard Services,Adobe-ColdFusion-Deserialization,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Adult Content,FortiGuard Services,Adult-Content,y,services; threats; management; outbreak; outbreak alert
+Advanced Threat,FortiGuard Services,Advanced-Threat,y,fortiguard; fortiguard labs; threat intelligence; threats; tank
+Advanced Threat Protection,FortiGuard Services,Advanced-Threat-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Akira Ransomware,FortiGuard Services,Akira-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Analyzing Emotet Activity,FortiGuard Services,Analyzing-Emotet-Activity,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; malware
+Androxgh0st,FortiGuard Services,Androxgh0st,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Anonymous Hacker Group,FortiGuard Services,Anonymous-Hacker-Group,y,services; threats; management; outbreak; outbreak alert
+Anti-Flood Attack Protection,FortiGuard Services,Anti-Flood-Attack-Protection,y,fortiguard; fortiguard labs; threat intelligence; threats
+Antispam,FortiGuard Services,Antispam,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Apache RocketMQ,FortiGuard Services,Apache-RocketMQ,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; rocket
+Application Control,FortiGuard Services,Application-Control,y,fortiguard; fortiguard labs; threat intelligence; threats; settings
+Application Shield,FortiGuard Services,Application-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Application-Gear,FortiGuard Services,Application-Gear,y,fortiguard; fortiguard labs; threat intelligence; threats; application
+Artificial Intelligence,FortiGuard Services,Artificial-Intelligence,y,services; threats; management; outbreak; outbreak alert
+Artificial Neural Network-Deep Learning,FortiGuard Services,Artificial-Neural-Network-Deep-Learning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Asset Discovery,FortiGuard Services,Asset-Discovery,y,fortiguard; fortiguard labs
+Attack Surface Security Service,FortiGuard Services,Attack-Surface-Security-Service,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Authentication Bypass,FortiGuard Services,Authentication-Bypass,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+AvosLocker,FortiGuard Services,AvosLocker,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+Bitcoin Mining,FortiGuard Services,Bitcoin-Mining,y,services; threats; management; outbreak; outbreak alert
+Black Basta,FortiGuard Services,Black-Basta,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; cubes
+BlackCat,FortiGuard Services,BlackCat,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; code
+Blackbyte Ransomware,FortiGuard Services,Blackbyte-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Botnet,FortiGuard Services,Botnet,y,fortiguard; fortiguard labs; threat intelligence; threats
+Broken Troubleshooting,FortiGuard Services,Broken-Troubleshooting,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tools
+C2,FortiGuard Services,C2,y,fortiguard; fortiguard labs; threat intelligence; core elements
+CASB,FortiGuard Services,CASB,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; unified sase
+CONTI Ransomware,FortiGuard Services,CONTI-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+Click Protect,FortiGuard Services,Click-Protect,y,fortiguard; fortiguard labs; threat intelligence; threats; shield; button
+Content Disarm and Reconstruction,FortiGuard Services,Content-Disarm-and-Reconstruction,y,fortiguard; fortiguard labs; threat intelligence; threats; document
+Cosmic Energy,FortiGuard Services,Cosmic-Energy,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ot-aware security fabric; power
+Credential Stuffing Service,FortiGuard Services,Credential-Stuffing-Service,y,fortiguard; fortiguard labs; threat intelligence; threats; password
+Credential Stuffing Shield,FortiGuard Services,Credential-Stuffing-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Cuba,FortiGuard Services,Cuba,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+DDoS,FortiGuard Services,DDoS,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall
+DLP,FortiGuard Services,DLP,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; fortiproxy; unified sase
+DNS,FortiGuard Services,DNS,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Darkside,FortiGuard Services,Darkside,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+DearCry,FortiGuard Services,DearCry,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; eye
+Domain Reputation Service for FortiDDoS,FortiGuard Services,Domain-Reputation-Service-for-FortiDDoS,y,fortiguard; fortiguard labs; threat intelligence; threats; web
+Doman Reputation Shield,FortiGuard Services,Doman-Reputation-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Enterprise Protection,FortiGuard Services,Enterprise-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Expert Systems,FortiGuard Services,Expert-Systems,y,fortiguard; fortiguard labs; threat intelligence; threats
+F5,FortiGuard Services,F5,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; skull
+Flood Attack,FortiGuard Services,Flood-Attack,y,fortiguard; fortiguard labs; threat intelligence; threats
+Follina,FortiGuard Services,Follina,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; malware
+FortiAI Protect,FortiGuard Services,FortiAI-Protect,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; security; fortiai; protect
+FortiCare,FortiGuard Services,FortiCare,y,fortiguard; fortiguard labs; threat intelligence; core elements
+FortiGate AI-powered Security Bundles,FortiGuard Services,FortiGate-AI-powered-Security-Bundles,y,fortiguard; fortiguard labs; threat intelligence; threats
+FortiGuard AI-Powered Services,FortiGuard Services,FortiGuard-AI-Powered-Services,y,fortiguard; ai-powered services; sheild
+FortiGuard Labs,FortiGuard Services,FortiGuard-Labs,y,fortiguard; threat intelligence; threats
+FortiGuard Service Bundle,FortiGuard Services,FortiGuard-Service-Bundle,y,fortiguard; fortiguard labs; threat intelligence; core elements
+FortiShield Bot Mitigation,FortiGuard Services,FortiShield-Bot-Mitigation,y,services; cloud services; cloud products
+GPT,FortiGuard Services,GPT,y,fortiguard; fortiguard labs; threat intelligence; threats
+Generic Known Threat,FortiGuard Services,Generic-Known-Threat,y,services; threats; management; outbreak; outbreak alert
+Generic Unknown Threat,FortiGuard Services,Generic-Unknown-Threat,y,services; threats; management; outbreak; outbreak alert
+Gootloader,FortiGuard Services,Gootloader,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hook
+Guard Miner,FortiGuard Services,Guard-Miner,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; pickaxe
+HIVE Nightmare,FortiGuard Services,HIVE-Nightmare,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Hack Tool,FortiGuard Services,Hack-Tool,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tool
+Hacker,FortiGuard Services,Hacker,y,fortiguard; fortiguard labs; threat intelligence; threats
+Heart Bleed,FortiGuard Services,Heart-Bleed,y,services; threats; management; outbreak; outbreak alert
+HelloKitty-Ransomware,FortiGuard Services,HelloKitty-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hellokitty
+HermeticWiper,FortiGuard Services,HermeticWiper,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; disc
+IBM CEV,FortiGuard Services,IBM-CEV,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; laptop
+IL CASB,FortiGuard Services,IL-CASB,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; unified sase
+IL MPS,FortiGuard Services,IL-MPS,y,fortiguard; il-mps
+IL Sandbox,FortiGuard Services,IL-Sandbox,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IP Reputation,FortiGuard Services,IP-Reputation,y,fortiguard; fortiguard labs; threat intelligence; threats
+IP Reputation Shield,FortiGuard Services,IP-Reputation-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IPS,FortiGuard Services,IPS,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Impersonation Analysis,FortiGuard Services,Impersonation-Analysis,y,services; threats; management; outbreak; outbreak alert
+Indicators of Compromise,FortiGuard Services,Indicators-of-Compromise,y,fortiguard; fortiguard labs; threat intelligence; threats; footprints; magnifying glass; investigate
+IoC,FortiGuard Services,IoC,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IoT,FortiGuard Services,IoT,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Ivanti Endpoint Manager Mobile,FortiGuard Services,Ivanti-Endpoint-Manager-Mobile,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+KASEYA VSA,FortiGuard Services,KASEYA-VSA,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Lemon Duck,FortiGuard Services,Lemon-Duck,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Link Archer,FortiGuard Services,Link-Archer,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+LockBit Ransomware,FortiGuard Services,LockBit-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Log4j,FortiGuard Services,Log4j,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+LokiBot Infostealer,FortiGuard Services,LokiBot-Infostealer,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+MOVEit,FortiGuard Services,MOVEit,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+MSHTML Vulnerability,FortiGuard Services,MSHTML-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; shield
+Machine Learning,FortiGuard Services,Machine-Learning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Machine Learning Poisoning,FortiGuard Services,Machine-Learning-Poisoning,y,services; threats; management; outbreak; outbreak alert
+Machine to Machine,FortiGuard Services,Machine-to-Machine-Attack,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malicious App,FortiGuard Services,Malicious-App,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malicious Code,FortiGuard Services,Malicious-Code,y,services; threats; management; outbreak; outbreak alert
+Malicious URL,FortiGuard Services,Malicious-URL,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malware,FortiGuard Services,Malware,y,fortiguard; fortiguard labs; threat intelligence; threats
+MicroBackdoor Remote Access,FortiGuard Services,MicroBackdoor-Remote-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; door
+Microsoft Sharepoint Vulnerability,FortiGuard Services,Microsoft-Sharepoint-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Mortal Kombat,FortiGuard Services,Mortal-Kombat,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; skull
+Msdt Follina,FortiGuard Services,Msdt-Follina,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+NLP Machine Translation,FortiGuard Services,NLP-Machine-Translation,y,fortiguard; fortiguard labs; threat intelligence; threats
+NLP Text Generation,FortiGuard Services,NLP-Text-Generation,y,fortiguard; fortiguard labs; threat intelligence; threats
+NOC-SOC Service,FortiGuard Services,NOC-SOC-Service,y,fortiguard; fortiguard labs; threat intelligence; threats; noc-soc
+Natural Language Processing,FortiGuard Services,Natural-Language-Processing,y,fortiguard; fortiguard labs; threat intelligence; threats
+OT,FortiGuard Services,OT,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Outbreak Detection,FortiGuard Services,Outbreak-Detection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+PSIRT issues,FortiGuard Services,PSIRT-issues,y,fortiguard; fortiguard labs; threat intelligence; threats
+PaperCut MF,FortiGuard Services,PaperCut-MF,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; scissors
+Partnerships,FortiGuard Services,Partnerships,y,services; technology; network; generic
+Phishing,FortiGuard Services,Phishing,y,fortiguard; fortiguard labs; threat intelligence; threats; email
+Planning,FortiGuard Services,Planning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Prestige,FortiGuard Services,Prestige,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; gem
+Print Nightmare,FortiGuard Services,Print-Nightmare,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; printer
+Proxy Execution,FortiGuard Services,Proxy-Execution,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; laptop
+Quantum Safe,FortiGuard Services,Quantum-Safe,y,fortiguard; fortiguard labs
+RCE Microsoft Vulnerability,FortiGuard Services,RCE-Microsoft-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+REvil Ransomware,FortiGuard Services,REvil-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock; datacenter
+Ransomware,FortiGuard Services,Ransomware,y,services; threats; management; outbreak; outbreak alert
+Raspberry Robin,FortiGuard Services,Raspberry-Robin,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+RedLine,FortiGuard Services,RedLine,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Redis,FortiGuard Services,Redis,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Reduce Risk,FortiGuard Services,Reduce-Risk,y,services; threats; management; outbreak; outbreak alert
+Remote Access,FortiGuard Services,Remote-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Rhysida Ransomware,FortiGuard Services,Rhysida-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; rhysida
+Robotics,FortiGuard Services,Robotics,y,fortiguard; fortiguard labs; threat intelligence; threats
+Router Malware,FortiGuard Services,Router-Malware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; router
+Sandbox,FortiGuard Services,Sandbox,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Sandbox Cloud,FortiGuard Services,Sandbox-Cloud,y,fortiguard; fortiguard labs; threat intelligence; threats
+Sec Rating,FortiGuard Services,Sec-Rating,y,fortiguard; sec-rating
+Security Rating,FortiGuard Services,Security%20Rating,y,fortiguard; checkmarks; shield
+Snake Malware,FortiGuard Services,Snake-Malware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; snake
+Solarview Compact Command,FortiGuard Services,Solarview-Compact-Command,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; solar panel
+Speech,FortiGuard Services,Speech,y,fortiguard; fortiguard labs; threat intelligence; threats
+Speech to Text,FortiGuard Services,Speech-to-Text,y,fortiguard; fortiguard labs; threat intelligence; threats
+Spook,FortiGuard Services,Spook,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ghost
+SpringShell,FortiGuard Services,SpringShell,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; app
+Sunburst,FortiGuard Services,Sunburst,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hacker
+Supervised ML,FortiGuard Services,Supervised-ML,y,fortiguard; fortiguard labs; threat intelligence; threats
+Supply Chain,FortiGuard Services,Supply-Chain,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; phone
+Tesla-malware-attack,FortiGuard Services,Tesla-malware-attack,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tesla malware
+Text to Speech,FortiGuard Services,Text-to-Speech,y,fortiguard; fortiguard labs; threat intelligence; threats
+ThinkPHP RCE,FortiGuard Services,ThinkPHP-RCE,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; app
+Tools,FortiGuard Services,Tools,y,services; technology; network; generic
+URL,FortiGuard Services,URL,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Unauthorized Access,FortiGuard Services,Unauthorized-Access,y,fortiguard; fortiguard labs; threat intelligence; threats
+Unified Threat Protection,FortiGuard Services,Unified-Threat-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Unsupervised ML,FortiGuard Services,Unsupervised-ML,y,fortiguard; fortiguard labs; threat intelligence; threats
+VM2 Sandbox,FortiGuard Services,VM2-Sandbox,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+VMware Command Injection Vulnerability,FortiGuard Services,VMware-Command-Injection-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; syringe
+Video Filtering,FortiGuard Services,Video-Filtering,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Virtual Patching Shield,FortiGuard Services,Virtual-Patching-Shield,y,fortiguard; fortiguard labs
+Virus Outbreak Service,FortiGuard Services,Virus-Outbreak-Service,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vision,FortiGuard Services,Vision,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vision Image Recognition,FortiGuard Services,Vision-Image-Recognition,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vulnerability,FortiGuard Services,Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; threats
+Web Filtering,FortiGuard Services,Web-Filtering,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Windows HTTP,FortiGuard Services,Windows-HTTP,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; worm
+WooCommerce Payments,FortiGuard Services,WooCommerce-Payments,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; pos
+Worms,FortiGuard Services,Worms,y,fortiguard; fortiguard labs; threat intelligence; threats
+Zepplin,FortiGuard Services,Zepplin,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Zero Day,FortiGuard Services,Zero-Day,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ot-aware security fabric
+Zero Day Exploit,FortiGuard Services,Zero-Day-Exploit,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; zero day; ot-aware security fabric; app
+Zoho RCE,FortiGuard Services,Zoho-RCE,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+Zombie,FortiGuard Services,Zombie,y,services; threats; management; outbreak; outbreak alert
+Zyxel Router Command,FortiGuard Services,Zyxel-Router-Command,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; syringe
+Zyxell Firewall,FortiGuard Services,Zyxell-Firewall,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+icedID,FortiGuard Services,icedID,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; robot
+inside game,FortiGuard Services,inside-game,y,fortiguard; fortiguard labs; threat intelligence; threats; hacker

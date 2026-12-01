@@ -1,0 +1,141 @@
+name,category,file,has_white,keywords
+Aerospace,Devices and Verticals,Aerospace,y,vertical; building; industry; ot-aware security fabric; aeroplane
+Agriculture,Devices and Verticals,Agriculture,y,vertical; building; industry; ot-aware security fabric; farm
+Airport,Devices and Verticals,Airport,y,buildings; locations; vertical; ot-aware security fabric; aeroplane
+Asset Management,Devices and Verticals,Asset-Management,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+Automation Action,Devices and Verticals,Automation-Action,y,fabric; connector; devops; api
+Automotive,Devices and Verticals,Automotive,y,vertical; building; industry; car; ot-aware security fabric
+Bank,Devices and Verticals,Bank,y,buildings; locations; vertical; ot-aware security fabric
+Branch Office,Devices and Verticals,Branch-Office,y,buildings; locations; vertical; ot-aware security fabric
+Bus,Devices and Verticals,Bus,y,transportation; mass transit; school bus
+Central Management,Devices and Verticals,Central-Management,y,secure connectivity; services; technology; network; generic; central management.
+Chemical,Devices and Verticals,Chemical,y,vertical; building; industry; ot-aware security fabric
+Church,Devices and Verticals,Church,y,buildings; locations; vertical
+"Cloud, Dynamic Cloud Policy",Devices and Verticals,Cloud%2C-Dynamic-Cloud-Policy,y,fabric; connector; devops; api; cloud
+Colocation,Devices and Verticals,Colocation,y,services; technology; network; generic
+Connector,Devices and Verticals,Connector,y,fabric; devops; api
+Construction,Devices and Verticals,Construction,y,vertical; building; industry; ot-aware security fabric
+Convention Center,Devices and Verticals,Convention-Center,y,buildings; locations; vertical
+Dam,Devices and Verticals,Dam,y,vertical; building; industry; ot-aware security fabric
+Data Center Building,Devices and Verticals,Data-Center-Building,y,buildings; locations; vertical; ot-aware security fabric
+Data Center Rack,Devices and Verticals,Data-Center-Rack,y,buildings; locations; vertical; server; servers
+Desktop,Devices and Verticals,Desktop,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+DevOps,Devices and Verticals,DevOps,y,fabric; connector; api
+Drone,Devices and Verticals,Drone,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+ELA,Devices and Verticals,ELA,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; license; graph
+EVCS,Devices and Verticals,EVCS,n,charge station
+EVSE,Devices and Verticals,EVSE,n,charge station
+Education Higher Ed,Devices and Verticals,Education-Higher-Ed,y,vertical; building; industry; higher education
+Education K-12,Devices and Verticals,Education-K-12,y,vertical; building; industry; k-12 education
+Endpoint CVE,Devices and Verticals,Endpoint-CVE,y,fabric; connector; devops; api
+Energy Utilities,Devices and Verticals,Energy-Utilities,y,vertical; building; industry; ot-aware security fabric
+Equipment,Devices and Verticals,Equipment,y,vertical; building; industry; ot-aware security fabric
+Extended Fabric Ecosystem,Devices and Verticals,Extended-Fabric-Ecosystem,y,fabric; connector; devops; api
+Fabric API,Devices and Verticals,Fabric-API,y,fabric; connector; devops; api
+Finance,Devices and Verticals,Finance,y,vertical; building; industry
+Finance ATM,Devices and Verticals,Finance-ATM,y,vertical; building; industry; finance; atm; ot-aware security fabric; card
+Food Manufacturing,Devices and Verticals,Food-Manufacturing,y,vertical; building; industry; ot-aware security fabric
+Government,Devices and Verticals,Government,y,buildings; locations; vertical; ot-aware security fabric
+HMI screen,Devices and Verticals,HMI-screen,y,devices; hmi; human-machine interface; computer; screen
+Hard Drive,Devices and Verticals,Hard-Drive,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Headquarters,Devices and Verticals,Headquarters,y,buildings; locations; vertical; ot-aware security fabric
+Healthcare,Devices and Verticals,Healthcare,y,vertical; building; industry; ot-aware security fabric
+Healthcare Medical Apps,Devices and Verticals,Healthcare-Medical-Apps,y,vertical; building; industry; healthcare app; ot-aware security fabric
+Hospital,Devices and Verticals,Hospital,y,buildings; locations; vertical; ot-aware security fabric
+Hospitality,Devices and Verticals,Hospitality-Bed,y,vertical; building; industry; hotel; ot-aware security fabric
+Hospitality Bell,Devices and Verticals,Hospitality-Bell,y,vertical; building; industry; hospitality; bell
+Hydro,Devices and Verticals,Hydro,y,vertical; building; industry; ot-aware security fabric
+ITSM,Devices and Verticals,ITSM,y,fabric; connector; devops; api
+IaaS Visibility,Devices and Verticals,IaaS-Visibility,y,fabric; connector; devops; api
+Industrial Control,Devices and Verticals,Industrial-Control,y,vertical; building; industry; ot-aware security fabric; valve
+Industry Events,Devices and Verticals,Industry-Events,y,services; technology; network; generic
+Industry Response,Devices and Verticals,Industry-Response,y,services; technology; network; generic
+Insurance,Devices and Verticals,Insurance,y,vertical; building; industry
+Kiosk,Devices and Verticals,Kiosk,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+LAN-WAN optimization,Devices and Verticals,LAN-WAN-optimization,y,lan; wan; network
+Laptop,Devices and Verticals,Laptop,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; laptop.svg
+Manufacturing,Devices and Verticals,Manufacturing,y,buildings; locations; vertical; ot-aware security fabric
+Maritime,Devices and Verticals,Maritime,y,vertical; building; industry; ot-aware security fabric
+Medium Business,Devices and Verticals,Medium-Business,y,buildings; locations; vertical
+Mid-Enterprise,Devices and Verticals,Mid-Enterprise,y,buildings; locations; vertical
+Mobile,Devices and Verticals,Mobile,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Multi-User,Devices and Verticals,Multi-User,y,services; technology; network; generic
+OT People,Devices and Verticals,OT-People,y,vertical; building; industry; ot-aware security fabric; workers
+Oil Barrel,Devices and Verticals,Oil-Barrel,y,vertical; building; industry; oil; ot-aware security fabric
+Oil Can,Devices and Verticals,Oil-Can,y,vertical; building; industry; ot-aware security fabric
+Oil Rig,Devices and Verticals,Oil-Rig,y,ot
+PIN Pad,Devices and Verticals,PIN-Pad,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+PLC,Devices and Verticals,PLC,y,chip; circuitboard
+Pharma,Devices and Verticals,Pharma,y,vertical; building; industry; pharmaceutical; ot-aware security fabric
+Phone,Devices and Verticals,Phone,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Podcast,Devices and Verticals,Podcast,y,services; technology; network; generic
+Point of Sale,Devices and Verticals,Point-of-Sale,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Point of Sale Machine,Devices and Verticals,Point-of-Sale-Machine,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices; point of sale
+Power Plant,Devices and Verticals,Power-Plant,y,buildings; locations; vertical; ot-aware security fabric
+Power Tower,Devices and Verticals,Power-Tower,y,vertical; building; industry; power; power line; ot-aware security fabric
+Printer,Devices and Verticals,Printer,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+ROI assets,Devices and Verticals,ROI-assets,y,marketing
+Residential,Devices and Verticals,Residential,y,buildings; locations; vertical; ot-aware security fabric
+Retail,Devices and Verticals,Retail,y,vertical; building; industry; ot-aware security fabric
+Retail Food,Devices and Verticals,Retail-Food,y,vertical; building; industry; ot-aware security fabric
+"Retail, Large",Devices and Verticals,Retail-Large,y,buildings; locations; vertical; retail; large; ot-aware security fabric
+"Retail, Small",Devices and Verticals,Retail-Small,y,buildings; locations; vertical; retail; small; ot-aware security fabric
+Robotic Arm,Devices and Verticals,Robotic-Arm,y,buildings; locations; vertical; ot-aware security fabric
+SASE,Devices and Verticals,SASE,y,fabric; connector; devops; api; unified sase
+"SDN, Dynamic SDN Policy",Devices and Verticals,SDN%2C-Dynamic-SDN-Policy,y,fabric; connector; devops; api; sdn
+SSO/Indentity,Devices and Verticals,SSO-Indentity,y,fabric; connector; devops; api; sso identity
+Safe,Devices and Verticals,Safe,y,vertical; building; industry; ot-aware security fabric
+School,Devices and Verticals,School,y,buildings; locations; vertical
+Secure Mobile Device,Devices and Verticals,Secure-Mobile-Device,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; mobile
+Security Camera,Devices and Verticals,Security-Camera,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; camera
+Service Provider,Devices and Verticals,Service-Provider,y,buildings; locations; vertical; service provider.svg
+Single-User,Devices and Verticals,Single-User,y,services; technology; network; generic
+Small Business,Devices and Verticals,Small-Business,y,buildings; locations; vertical
+Smart Car,Devices and Verticals,Smart-Car,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; car; ot-aware security fabric
+Smart Glasses,Devices and Verticals,Smart-Glasses,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; vr; headset
+Smart Home,Devices and Verticals,Smart-Home,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; house; ot-aware security fabric
+Smart Medical Device,Devices and Verticals,Smart-Medical-Device,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; medical; blood bag; ot-aware security fabric
+Smartwatch,Devices and Verticals,Smartwatch,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; watch
+Smokestack,Devices and Verticals,Smokestack,y,vertical; building; industry; ot-aware security fabric
+Stadium,Devices and Verticals,Stadium,y,buildings; locations; vertical; stadium.svg; ot-aware security fabric
+Surveillance Camera,Devices and Verticals,Surveillance-Camera,y,vertical; building; industry; surveillance-camera; ot-aware security fabric
+Tablet,Devices and Verticals,Tablet,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Theme Park,Devices and Verticals,Theme-Park,y,buildings; locations; vertical; ot-aware security fabric
+Threat Feeds,Devices and Verticals,Threat-Feeds,y,fabric; connector; devops; api
+Transportation Plane,Devices and Verticals,Transportation-Plane,y,vertical; building; industry; plane; ot-aware security fabric
+Transportation Train,Devices and Verticals,Transportation-Train,y,vertical; building; industry; train; ot-aware security fabric
+Transportation Truck,Devices and Verticals,Transportation-Truck,y,vertical; building; industry; truck; ot-aware security fabric
+University,Devices and Verticals,University,y,buildings; locations; vertical; ot-aware security fabric
+Waste Water,Devices and Verticals,Waste-Water,y,vertical; building; industry; ot-aware security fabric
+Water,Devices and Verticals,Water,y,vertical; building; industry; ot-aware security fabric
+Wifi,Devices and Verticals,Wifi-Generic,y,secure connectivity; services; technology; network; generic
+Wind Turbines,Devices and Verticals,Wind-Turbines,y,vertical; building; industry; ot-aware security fabric
+Wireless Appliance,Devices and Verticals,Wireless-Appliance,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; appliance; ot-aware security fabric
+Wireless Controller,Devices and Verticals,Wireless-Controller,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; controller; ot-aware security fabric
+Wireless Door,Devices and Verticals,Wireless-Door,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; doorhandle; ot-aware security fabric
+Wireless Fridge,Devices and Verticals,Wireless-Fridge,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; fridge; ot-aware security fabric
+Wireless Lightbulb,Devices and Verticals,Wireless-Lightbulb,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; lightbulb
+Wireless PIN Pad,Devices and Verticals,Wireless-PIN-Pad,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Wireless Printer,Devices and Verticals,Wireless-Printer,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; printer
+Wireless Roomba,Devices and Verticals,Wireless-Roomba,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; roomba
+Wireless Speaker,Devices and Verticals,Wireless-Speaker,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; speaker
+Wireless Thermostat,Devices and Verticals,Wireless-Thermostat,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; thermostat; ot-aware security fabric
+balance,Devices and Verticals,balance,y,marketing
+blog,Devices and Verticals,blog,y,marketing; asset
+bluetooth,Devices and Verticals,bluetooth,y,devices; mobile
+calendar,Devices and Verticals,calendar-tool,y,services; technology; network; generic; tools
+calendar,Devices and Verticals,calendar-marketing,y,digital; content; marketing
+cert,Devices and Verticals,cert,y,secure networking; sdn; external; generic technology; certificate; certification
+content,Devices and Verticals,content,y,digital; media
+dart board,Devices and Verticals,dart-board,y,secure networking; sdn; external; generic technology; dart; target
+digital sales,Devices and Verticals,digital-sales,y,marketing
+ebooks,Devices and Verticals,ebooks,y,marketing; asset; ebook
+infographs,Devices and Verticals,infographs,y,marketing; asset; infograph
+marketing pipeline,Devices and Verticals,marketing-pipeline,y,marketing; pipeline
+marketing priority,Devices and Verticals,marketing-priority,y,marketing; priority
+picture,Devices and Verticals,picture,y,image; landscape
+playbook,Devices and Verticals,playbook,y,marketing; asset
+playing field,Devices and Verticals,playing-field,y,marketing
+ship,Devices and Verticals,ship,y,maritime; sea
+stream,Devices and Verticals,stream-media,y,devices; digital; media
+up sell,Devices and Verticals,up-sell,y,marketing

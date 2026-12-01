@@ -1,0 +1,148 @@
+name,category,file,has_white,keywords
+ATP Firewall,Secure Networking,ATP-Firewall,y,solution; deployment; atp; firewall; advanced threat protection
+Accelerated Implementation,Secure Networking,Accelerated-Implementation,y,services; forticare; support
+Account,Secure Networking,Account,y,services; forticare; support
+Agreement,Secure Networking,Agreement,y,services; forticare; support
+Better Application Experience,Secure Networking,Better-Application-Experience,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; vxlan-firewall
+Bottleneck,Secure Networking,Bottlenecking,y,sdn; external; generic technology; better-application-experience
+Business Continuity,Secure Networking,Business-Continuity,y,sdn; external; generic technology; bottlenecking
+Carrier Class Firewall,Secure Networking,Carrier-Class-Firewall,y,solution; deployment; firewall; signal tower
+Cloud Firewall,Secure Networking,Cloud-Firewall,y,solution; deployment; firewall
+Connections/sec,Secure Networking,Connections-Per-Sec,y,sdn; external; generic technology; connections-per-sec
+Consolidation,Secure Networking,Consolidation,y,sdn; external; generic technology
+Convergence,Secure Networking,Convergence,y,sdn; external; generic technology
+Customized,Secure Networking,Customized,y,services; forticare; support
+Customized Care,Secure Networking,Customized-Care,y,services; forticare; support
+Data Center Firewall,Secure Networking,Data-Center-Firewall,y,solution; deployment; data center; data stack
+Database Protection,Secure Networking,Database-Protection,y,services; service providers; csp; network elements; database
+Device,Secure Networking,Device,y,services; forticare; support
+Distributed Firewall,Secure Networking,Distributed-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall
+ENT Firewall,Secure Networking,ENT-Firewall,y,solution; deployment; enterprise firewall; brick
+Elephant Flow,Secure Networking,Elephant-Flow,y,hybrid mesh firewall; sdn; external; generic technology; elephant-flow
+Enterprise,Secure Networking,Enterprise,y,devices and verticals; buildings; locations; vertical
+Evolve,Secure Networking,Evolve,y,services; forticare; support
+"Firewall, Generic",Secure Networking,Firewall,y,hybrid mesh firewall; sdn; external; generic technology; firewall
+Flame,Secure Networking,Flame,y,hybrid mesh firewall; sdn; external; generic technology
+FortiAIGate,Secure Networking,FortiAIGate,y,fortigate; ai; ai gate
+FortiAIOps,Secure Networking,FortiAIOps,y,product; artificial intelligence; ai operations; brain; circle; squid
+FortiAP,Secure Networking,FortiAP,y,product; access point; signal; wireless; waves
+FortiCamera,Secure Networking,FortiCamera,y,product; hardware; security camera; sentry
+FortiCamera Cloud,Secure Networking,FortiCamera-Cloud,y,services; cloud services; cloud products
+FortiCarrier,Secure Networking,FortiCarrier,y,product; hardware; carrier; squares; sync
+FortiCentral,Secure Networking,FortiCentral,y,
+FortiConverter,Secure Networking,FortiConverter,y,product; converter
+FortiConverter Cloud,Secure Networking,FortiConverter-Cloud,y,services; cloud services; cloud products
+FortiData-Master_FortiCentral,Secure Networking,FortiData,y,fortidata; forticentral; folder; thumbprint; identity; shield
+FortiDrive (Secure Networking),Secure Networking,FortiDrive-Secure-Networking,y,sdn; external; secure networking. fortidrive
+FortiEdge-Cloud,Secure Networking,FortiEdge-Cloud,y,sdn; solution; fortiedge; cloud
+FortiExtender,Secure Networking,FortiExtender,y,product; extender; antenna; boxes; signal
+FortiExtender LAN,Secure Networking,FortiExtender-LAN,y,product; extender; network; antenna; boxes; signal
+FortiFone,Secure Networking,FortiFone,y,product; phone; reciever
+FortiGate,Secure Networking,FortiGate,y,product; firewall; hardware; fire; wall; brick
+FortiGate Cloud,Secure Networking,FortiGate-Cloud,y,product; fortigate; cloud; firewall
+FortiGate-as-a-Service Cloud,Secure Networking,FortiGate-as-a-Service-Cloud,y,fortigate as a service; fgaas
+FortiIsolator,Secure Networking,FortiIsolator,y,product; program; software; isolate; window
+FortiLink,Secure Networking,FortiLink,y,product; link; chain
+FortiLink NAC,Secure Networking,FortiLink-NAC,y,product; fortilink; link; chain; nac; network access control
+FortiManagement-Cloud,Secure Networking,FortiManagement-Cloud,y,fortimanagement cloud; cloud; tick; check; shield; segments
+FortiManager,Secure Networking,FortiManager,y,product; clipboard
+FortiManager-Secure Networking,Secure Networking,FortiManager-Secure-Networking,y,fortimanager secure networking
+FortiManager-as-a-Service,Secure Networking,FortiManager-as-a-Service,y,fortimanager as a service; fmgaas
+FortiMonitor Cloud,Secure Networking,FortiMonitor-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiNAC,Secure Networking,FortiNAC,y,product; software; network access control; radar
+FortiPresence,Secure Networking,FortiPresence,y,product; software; gps; location; signal
+FortiProxy,Secure Networking,FortiProxy,y,product; software; proxy; location protection
+FortiRecorder,Secure Networking,FortiRecorder,y,product; hardware; recorder; recording; square
+FortiSAT,Secure Networking,FortiSAT,y,dialog; person
+FortiSentry,Secure Networking,FortiSentry,y,sdn; external; eye
+FortiSwitch,Secure Networking,FortiSwitch,y,product; software; switch; arrows; cross
+FortiSwitch Manager,Secure Networking,FortiSwitch-Manager,y,clipboard
+FortiSwitch Rugged,Secure Networking,FortiSwitch-Rugged,y,sdn; external; fortiswitch; rugged
+FortiSwitchNMS,Secure Networking,FortiSwitchNMS,y,sdn; external; fortiswtch; nms
+FortiTelemetry,Secure Networking,FortiTelemetry,y,sdn; external; telemetry
+FortiView,Secure Networking,FortiView,y,product; software; chart; graph; visibility; magnifying glass
+FortiVoice,Secure Networking,FortiVoice,y,product; software; voice; call; voicemail; answering; phone
+FortiVoice Cloud,Secure Networking,FortiVoice-Cloud,y,services; cloud services; cloud products
+FortiWiFi,Secure Networking,FortiWiFi,y,product; software; wifi; wireless
+FortiZTP,Secure Networking,FortiZTP,y,ztp
+Four Hour,Secure Networking,Four-Hour,y,services; forticare; support
+Guide,Secure Networking,Guide,y,services; forticare; support
+High Availability,Secure Networking,High-Availability,y,hybrid mesh firewall; sdn; external; generic technology; high-availability
+Hyperscale Applications,Secure Networking,Hyperscale-Applications,y,hybrid mesh firewall; sdn; external; generic technology; hyperscale-applications
+Hyperscale Data Center,Secure Networking,Hyperscale-Data-Center,y,hybrid mesh firewall; sdn; external; generic technology; hyperscale-data-center
+Hyperscale Firewall,Secure Networking,Hyperscale-Firewall,y,solution; deployment; atoms
+IP Address Management,Secure Networking,IP-Address-Management,y,services; operations; operational services
+Increasing Costs,Secure Networking,Increasing-TCO,y,sdn; external; generic technology; increasing-tco
+Internal CSP,Secure Networking,Internal-CSP,y,services; service providers; csp; network elements; database
+Internal Segmentation Firewall,Secure Networking,Internal-Segmentation-Firewall,y,solution; deployment; cells; hive
+LAN Edge Firewall,Secure Networking,LAN-Edge-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; lan-edge-firewall; secure connectivity
+LTE 5g,Secure Networking,LTE-5G,y,sdn; external; generic technology; lte-5g
+LTE/5G Wireless WAN,Secure Networking,LTE-G-Wireless-WAN,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; lte-5g-wireless-wan
+Low Latency,Secure Networking,Low-Latency,y,hybrid mesh firewall; sdn; external; generic technology; low-latency
+Low Latency Firewall,Secure Networking,Low-Latency-Firewall,y,sdn; external; generic technology
+Lower TCO,Secure Networking,Lower-TCO,y,hybrid mesh firewall; sdn; external; generic technology; lower-tco
+MSSPs,Secure Networking,MSSPs,y,services; service providers; csp; network elements; database
+Managed FortiGate Service,Secure Networking,Managed-FortiGate-Service,y,sdn; solution; fortigate manager; cloud
+Many Point Products,Secure Networking,Many-Point-Products,y,sdn; external; generic technology; many-point-products
+Migrate,Secure Networking,Migrate,y,services; forticare; support
+Mobile CSPs,Secure Networking,Mobile-CSPs,y,services; service providers; csp; network elements; database
+NGFW with Services,Secure Networking,NGFW-with-Services,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; ngfw-with-services
+Needs Update,Secure Networking,Needs-Update,y,services; forticare; support
+Network CSPs,Secure Networking,Network-CSPs,y,services; service providers; csp; network elements; database
+"Network Security, Generic",Secure Networking,Network-Security,y,hybrid mesh firewall; sdn; external; generic technology; network-security
+"Next Generation Firewall, Generic",Secure Networking,Next-Generation,y,hybrid mesh firewall; sdn; external; generic technology; next-generation
+Next-Generation Firewall,Secure Networking,Next-Generation-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; next-generation-firewall; sase; unified sase
+OCVPN-Portal Cloud,Secure Networking,OCVPN-Portal-Cloud,y,secure connectivity; services; cloud services; cloud products
+OS Fingerprinting,Secure Networking,OS-Fingerprinting,y,sdn; external; generic technology; os-fingerprinting
+OT Engineer,Secure Networking,OT-Engineer,y,services; forticare; support; ot-aware security fabric engineer; devices and verticals; ot-aware security fabric
+Open Ports,Secure Networking,Open-Ports,y,hybrid mesh firewall; sdn; external; generic technology; open-ports
+Operational Efficiency,Secure Networking,Operational-Efficiency,y,hybrid mesh firewall; sdn; external; generic technology; operational-efficiency; fortimanager
+Optimization,Secure Networking,Optimization,y,services; forticare; support
+Overlay Controller VPN,Secure Networking,Overlay-Controller-VPN,y,network operations; ai; ai-ops; ai-driven; noc; operational services; services
+Overlay Controller VPN Cloud,Secure Networking,Overlay-Controller-VPN-Cloud,y,services; operations; operational services
+PIN Entry,Secure Networking,PIN-Entry,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices; pin pad
+Partner CSP,Secure Networking,Partner-CSP,y,services; service providers; csp; network elements; database
+Penetration Testing,Secure Networking,Penetration-Testing,y,services; forticare; support
+Professional Service,Secure Networking,Professional-Service,y,services; forticare; support
+Providers,Secure Networking,Providers,y,services; forticare; support
+RMA 2,Secure Networking,RMA-2,y,services; forticare; support
+Risk Management,Secure Networking,Risk-Management,y,sdn; external; generic technology; risk-management
+Router Firewall,Secure Networking,Router-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; router-firewall
+"Router, generic",Secure Networking,Router,y,hybrid mesh firewall; sdn; external; generic technology; router
+Rugged Firewall,Secure Networking,Rugged-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; router-firewall
+"Rugged, generic",Secure Networking,Rugged,y,sdn; external; generic technology; rugged; ot-aware security fabric; hybrid mesh firewall
+"SD Branch, Generic",Secure Networking,SD-Branch,y,secure connectivity; sdn; external; generic technology; sd-branch; hybrid mesh firewall
+SD-Branch Firewall,Secure Networking,SD-Branch-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; rugged-firewall; ot-aware security fabric
+SMB Firewall,Secure Networking,SMB-Firewall,y,sase; solutions; deployment scenarios; firewall; secure-web-gateway; fortiproxy; proxy; hybrid mesh firewall; unified sase
+SSL Inspection,Secure Networking,SSL-Inspection,y,hybrid mesh firewall; sdn; external; generic technology; ssl-inspection
+SSL Inspection Firewall,Secure Networking,SSL-Inspection-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; smb-firewall
+SSL VPN Firewall,Secure Networking,SSL-VPN-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; ssl-inspection-firewall
+Secure Equipment,Secure Networking,Secure-Equipment,y,services; forticare; support
+Secure RMA,Secure Networking,Secure-RMA,y,services; forticare; support
+Secure VPN Tunnel,Secure Networking,Secure-VPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; vpn
+"Secure Web Gateway, Generic",Secure Networking,Secure-Web-Gateway-2,y,sase; sdn; external; generic technology; secure-web-gateway-2; fortiproxy; proxy; unified sase
+Security Awareness Training,Secure Networking,Security-Awareness-Training,y,services; fortiguard; security training; security awareness; training
+Security Profiles,Secure Networking,Security-Profiles,y,sdn; external; generic technology; security-profiles
+Segmentation,Secure Networking,Segmentation,y,hybrid mesh firewall; sdn; external; generic technology; ot-aware security fabric
+Server Load Balancing,Secure Networking,Server-Load-Balancing,y,sdn; external; generic technology; server-load-balancing
+Service Provider,Secure Networking,Service-Provider-SP,y,devices and verticals; buildings; locations; vertical; service provider.svg
+Support,Secure Networking,Support,y,services; forticare
+Switching,Secure Networking,Switching,y,sdn; external; generic technology; ot-aware security fabric; secure connectivity
+Traffic Shaping,Secure Networking,Traffic-Shaping,y,sdn; external; generic technology; traffic-shaping; secure connectivity
+Troubleshooting,Secure Networking,Troubleshooting,y,services; forticare; support
+UTP Firewall,Secure Networking,UTP-Firewall,y,solutions; deployment scenarios; firewall; ssl-vpn-firewall
+Unsecure Equipment,Secure Networking,Unsecure-Equipment,y,services; forticare; support
+Updated,Secure Networking,Updated,y,services; forticare; support
+VDOM,Secure Networking,VDOM,y,hybrid mesh firewall; sdn; external; generic technology
+VLAN,Secure Networking,VLAN,y,sdn; external; generic technology
+VPN Firewall,Secure Networking,VPN-Firewall,y,cloud security; solutions; deployment scenarios; firewall; virtual-firewall; hybrid mesh firewall
+VXLAN Firewall,Secure Networking,VXLAN-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; vpn-firewall
+Virtual Firewall,Secure Networking,Virtual-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; utp-firewall
+Virtual Machine,Secure Networking,Virtual,y,cloud security; sdn; external; generic technology; virtual
+Virtual Patching,Secure Networking,Virtual-Patching,y,sdn; external; generic technology; virtual-patching; ot-aware security fabric
+WAN,Secure Networking,WAN,y,sdn; external; generic technology
+WOC,Secure Networking,WOC,y,sdn; external; generic technology
+"Web Gateway, Generic",Secure Networking,Web-Gateway-Generic,y,sase; sdn; external; generic technology; secure-web-gateway; fortiproxy; proxy; unified sase
+Wireless,Secure Networking,Wireless,y,sdn; external; generic technology
+ZTNA Firewall,Secure Networking,ZTNA-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall
+optimization,Secure Networking,optimization-support,y,services; forticare; support

@@ -1,0 +1,21 @@
+# Fortinet Icons
+
+> Mirror of the official Fortinet Icon Library (icons.fortinet.com), updated weekly. 798 icons, each as SVG and 512px PNG, with default and white versions. Read AGENTS.md first.
+
+Base URL: https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/
+
+## Start here
+- [AGENTS.md](https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/AGENTS.md): how to find, choose and insert icons, plus usage rules
+
+## Indexes
+- [index/products.json](https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/index/products.json): Forti* product name -> icon URLs and variants
+- [index/icons.csv](https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/index/icons.csv): every icon (name, category, file, has_white, keywords)
+- index/categories/<category>.csv: the same rows split by category (see AGENTS.md for the list)
+
+## Files
+- icons/<file>.svg and icons/<file>-white.svg
+- png/<file>.png and png/<file>-white.png
+
+## Optional
+- [manifest.json](https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/manifest.json): full metadata, including removed icons
+- [CHANGELOG.md](https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/CHANGELOG.md): weekly changes

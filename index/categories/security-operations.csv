@@ -1,0 +1,116 @@
+name,category,file,has_white,keywords
+AI App Detection,Security Operations,AI-App-Detection,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; application detection
+AI App Detection and Control,Security Operations,AI-App-Detection-and-Control,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai application control; detection and control
+AI Network Engines,Security Operations,AI-Network-Engines,y,secure connectivity; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+AI Security Engines,Security Operations,AI-Security-Engines,y,security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+AI Threat Hunter,Security Operations,AI-Threat-Hunter,y,ai-powered secops; ai; ai-ops; ai-driven; soc; threats; threat hunter; people
+AI-Enabled Analytics,Security Operations,AI-Enabled-Analytics,y,security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+Adaptive Threat Hunting,Security Operations,Adaptive-Threat-Hunting,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Advanced Email Security,Security Operations,Advanced-Email-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; email
+Advanced Protection,Security Operations,Advanced-Protection,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Agentless,Security Operations,Agentless,y,ai-powered secops; ai; ai-ops; ai-driven; soc; threats; people
+Auto Configuration,Security Operations,Auto-Configuration,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; config
+Automate and Autonomous,Security Operations,Automate-and-Autonomous,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; automate; autonomous
+Automated Alert Triage,Security Operations,Automated-Alert-Triage,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; cloud; forticloud; cloud marketplace
+Browser Extension Risk,Security Operations,Browser-Extension-Risk,y,ai-powered secops; ai; ai-ops; ai-driven; soc; internet; threat
+CDR,Security Operations,CDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CIEM,Security Operations,CIEM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CSPM,Security Operations,CSPM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CWPP,Security Operations,CWPP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Client Security,Security Operations,Client-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Cloud Threat Detection,Security Operations,Cloud-Threat-Detection,y,cloud security; secops; technology
+Cloud Vulnerability,Security Operations,Cloud-Vulnerability,y,cloud security; secops; technology
+Code Security,Security Operations,Code-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+Collaboration Tool,Security Operations,Collaboration-Tool,y,ai-powered secops; ai; ai-ops; ai-driven; soc; coding
+Collaboration Workspace,Security Operations,Collaboration-Workspace,y,ai-powered secops; ai; ai-ops; ai-driven; soc; coding
+Detect,Security Operations,Detect,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+DevSec Code Security,Security Operations,DevSec-Code-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Email Service Provider,Security Operations,Email-Service-Provider,y,ai-powered secops; ai; ai-ops; ai-driven; soc; email; service provider
+Enhanced Accuracy,Security Operations,Enhanced-Accuracy,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Fabric Automation,Security Operations,Fabric-Automation,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+FortiAI,Security Operations,FortiAI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; assistant; advisor
+FortiAI Secure AI,Security Operations,FortiAI-Secure-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; fortiai; secure ai
+FortiAI-Assist,Security Operations,FortiAI-Assist,y,assist; robot; gpt; assistant
+FortiAnalyzer,Security Operations,FortiAnalyzer,y,cloud security; application security; products; cloud; ot-aware security fabric
+FortiAnalyzer Big Data,Security Operations,FortiAnalyzer-Big-Data,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Cloud,Security Operations,FortiAnalyzer-Cloud,y,ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiAnalyzer Collector,Security Operations,FortiAnalyzer-Collector,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Member,Security Operations,FortiAnalyzer-Member,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Supervisor,Security Operations,FortiAnalyzer-Supervisor,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAuthenticator,Security Operations,FortiAuthenticator,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiAuthenticator Cloud,Security Operations,FortiAuthenticator-Cloud,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiCART,Security Operations,FortiCART,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiCNAPP,Security Operations,FortiCNAPP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+FortiCNP,Security Operations,FortiCNP,y,cloud security; application security; products; cloud
+FortiCNP Container Guardian,Security Operations,FortiCNP-Container-Guardian,y,cloud security; application security; products; cloud
+FortiCWP Cloud,Security Operations,FortiCWP-Cloud,y,services; cloud services; cloud products
+FortiClient,Security Operations,FortiClient,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; epp; unified sase
+FortiClient EMS,Security Operations,FortiClient-EMS,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; endpoint management; unified sase
+FortiDLP,Security Operations,FortiDLP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; nextdlp; data loss prevention
+FortiDLP Cloud,Security Operations,FortiDLP-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; nextdlp; data loss prevention
+FortiData,Security Operations,FortiData-SecOps,y,star; shield; data
+FortiDeceptor,Security Operations,FortiDeceptor,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiDevSec Cloud,Security Operations,FortiDevSec-Cloud,y,services; cloud services; cloud products
+FortiEAP,Security Operations,FortiEAP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiEDR,Security Operations,FortiEDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiGuard IR Service,Security Operations,FortiGuard-IR-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services; ot-aware security fabric
+FortiGuard MDR Service,Security Operations,FortiGuard-MDR-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services; ot-aware security fabric
+FortiGuest,Security Operations,FortiGuest,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; forticonnect; unified sase
+FortiHSM,Security Operations,FortiHSM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiIdentity Cloud,Security Operations,FortiIdentity-Cloud,y,fortiidentity; identity; cloud
+FortiInsight,Security Operations,FortiInsight,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products
+FortiInsight Cloud,Security Operations,FortiInsight-Cloud,y,services; cloud services; cloud products
+FortiNDR,Security Operations,FortiNDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiNDR-Cloud,Security Operations,FortiNDR-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; fortindr; cloud; ot-aware security fabric
+FortiPAM,Security Operations,FortiPAM,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiRecon,Security Operations,FortiRecon,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements; ai-powered secops; ai; ai-driven; soc; products; ot-aware security fabric; eye
+FortiResponder Service,Security Operations,FortiResponder-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+FortiSIEM,Security Operations,FortiSIEM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; visibility; detection; response; ioc; ml; behavior; ueba; ot-aware security fabric
+FortiSIEM Cloud,Security Operations,FortiSIEM-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; visibility; detection; response; ioc; ml; behavior; ueba; ot-aware security fabric
+FortiSOAR,Security Operations,FortiSOAR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; orchestration; automation; ml; ot-aware security fabric
+FortiSOAR Cloud,Security Operations,FortiSOAR-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; fortisoar; orchestration; automation; ml; ot-aware security fabric
+FortiSOC,Security Operations,FortiSOC,y,soc; socaas
+FortiSandbox,Security Operations,FortiSandbox,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiSandbox Cloud,Security Operations,FortiSandbox-Cloud,y,services; cloud services; cloud products
+FortiScanner,Security Operations,FortiScanner,y,application security; cloud security; products; cloud
+FortiScanner-Cloud,Security Operations,FortiScanner-Cloud,y,application security; cloud security; products; cloud; fortiscanner cloud
+FortiTIP,Security Operations,FortiTIP,y,fortiguard; fortiguard labs; services
+FortiTester,Security Operations,FortiTester,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+FortiToken,Security Operations,FortiToken,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiToken Cloud,Security Operations,FortiToken-Cloud,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiTrust Identity,Security Operations,FortiTrust-Identity,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiXDR,Security Operations,FortiXDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+Fortinet SOCaaS Cloud,Security Operations,Fortinet-SOCaaS-Cloud,y,services; cloud services; cloud products
+IPS Firewall,Security Operations,IPS-Firewall,y,secure networking; solutions; deployment scenarios; firewall; ips-firewall
+Incident Response Service,Security Operations,Incident-Response-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+Investigate,Security Operations,Investigate,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Kubernetes,Security Operations,Kubernetes,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Managed Detection and Response,Security Operations,Managed-Detection-and-Response,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+Management Tuning,Security Operations,Management-Tuning,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Mature AI,Security Operations,Mature-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Monitoring,Security Operations,Monitoring,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+NDR,Security Operations,NDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+NOC-SOC 1,Security Operations,NOC-SOC-1,y,network operations; services; technology; network; generic
+NOC-SOC 2,Security Operations,NOC-SOC-2,y,network operations; services; technology; network; generic
+NOC-SOC 3,Security Operations,NOC-SOC-3,y,network operations; services; technology; network; generic
+Near Zero False Positive,Security Operations,Near-Zero-False-Positive,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; false positive
+Overwhelmed NOC SOC,Security Operations,Overwhelmed-NOC-SOC,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; noc; overwhelmed
+Policy Creation,Security Operations,Policy-Creation,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; certificate; license
+Predictive and Adaptive,Security Operations,Predictive-and-Adaptive,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; predictive; adaptive
+Print Spooler,Security Operations,Print-Spooler,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Prioritize and Reduce Risk,Security Operations,Prioritize-and-Reduce-Risk,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; prioritize risk; reduce risk
+Real Time Insights,Security Operations,Real-Time-Insights,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; real time; insights
+Respond,Security Operations,Respond,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Root Cause Tracing,Security Operations,Root-Cause-Tracing,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; root cause; tracing
+SOCaaS,Security Operations,SOCaaS,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+Secure Gen AI,Security Operations,Secure-Gen-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+Security Monitoring,Security Operations,Security-Monitoring,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Threat Detection and Response,Security Operations,Threat-Detection-and-Response,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Virtual Security Analyst,Security Operations,Virtual-Security-Analyst,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Vulnerabilities in AI,Security Operations,Vulnerabilities-in-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai vulnerability; vulnerabilities; vulnerable
+Vulnerability Assessment,Security Operations,Vulnerability-Assessment,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Vulnerability Management,Security Operations,Vulnerability-Management,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Vulnerability Scan,Security Operations,Vulnerability-Scan,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Weaponization of AI,Security Operations,Weaponization-of-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai weaponization
+Workplace Security,Security Operations,Workplace-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; workspace security
+XDR,Security Operations,XDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric

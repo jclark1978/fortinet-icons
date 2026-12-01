@@ -142,6 +142,10 @@ def main():
 
     write_catalog(manifest)
 
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import build_index  # noqa: E402
+    build_index.build(changes["added"] + changes["updated"])
+
     if not old:
         CHANGELOG.write_text(
             "# Changelog\n\nIcons added or updated by the weekly sync.\n\n"

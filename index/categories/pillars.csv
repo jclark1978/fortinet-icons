@@ -1,0 +1,7 @@
+name,category,file,has_white,keywords
+FortiGuard,Pillars,FortiGuard,y,fortiguard services; fortiguard labs; threat intelligence; core elements; shield
+SASE Firewall,Pillars,SASE-Firewall,y,pillar; security fabric
+Secure Networking,Pillars,Secure-Networking,y,pillar; security fabric; cube
+Security Fabric,Pillars,Security-Fabric,y,pillar; circle
+Security Operations,Pillars,Security-Operations,y,pillar; security fabric; ai-powered secops; shield
+Unified SASE,Pillars,Unified-SASE,y,pillar; security fabric

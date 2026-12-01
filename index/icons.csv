@@ -1,0 +1,799 @@
+name,category,file,has_white,keywords
+Aerospace,Devices and Verticals,Aerospace,y,vertical; building; industry; ot-aware security fabric; aeroplane
+Agriculture,Devices and Verticals,Agriculture,y,vertical; building; industry; ot-aware security fabric; farm
+Airport,Devices and Verticals,Airport,y,buildings; locations; vertical; ot-aware security fabric; aeroplane
+Asset Management,Devices and Verticals,Asset-Management,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+Automation Action,Devices and Verticals,Automation-Action,y,fabric; connector; devops; api
+Automotive,Devices and Verticals,Automotive,y,vertical; building; industry; car; ot-aware security fabric
+Bank,Devices and Verticals,Bank,y,buildings; locations; vertical; ot-aware security fabric
+Branch Office,Devices and Verticals,Branch-Office,y,buildings; locations; vertical; ot-aware security fabric
+Bus,Devices and Verticals,Bus,y,transportation; mass transit; school bus
+Central Management,Devices and Verticals,Central-Management,y,secure connectivity; services; technology; network; generic; central management.
+Chemical,Devices and Verticals,Chemical,y,vertical; building; industry; ot-aware security fabric
+Church,Devices and Verticals,Church,y,buildings; locations; vertical
+"Cloud, Dynamic Cloud Policy",Devices and Verticals,Cloud%2C-Dynamic-Cloud-Policy,y,fabric; connector; devops; api; cloud
+Colocation,Devices and Verticals,Colocation,y,services; technology; network; generic
+Connector,Devices and Verticals,Connector,y,fabric; devops; api
+Construction,Devices and Verticals,Construction,y,vertical; building; industry; ot-aware security fabric
+Convention Center,Devices and Verticals,Convention-Center,y,buildings; locations; vertical
+Dam,Devices and Verticals,Dam,y,vertical; building; industry; ot-aware security fabric
+Data Center Building,Devices and Verticals,Data-Center-Building,y,buildings; locations; vertical; ot-aware security fabric
+Data Center Rack,Devices and Verticals,Data-Center-Rack,y,buildings; locations; vertical; server; servers
+Desktop,Devices and Verticals,Desktop,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+DevOps,Devices and Verticals,DevOps,y,fabric; connector; api
+Drone,Devices and Verticals,Drone,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+ELA,Devices and Verticals,ELA,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; license; graph
+EVCS,Devices and Verticals,EVCS,n,charge station
+EVSE,Devices and Verticals,EVSE,n,charge station
+Education Higher Ed,Devices and Verticals,Education-Higher-Ed,y,vertical; building; industry; higher education
+Education K-12,Devices and Verticals,Education-K-12,y,vertical; building; industry; k-12 education
+Endpoint CVE,Devices and Verticals,Endpoint-CVE,y,fabric; connector; devops; api
+Energy Utilities,Devices and Verticals,Energy-Utilities,y,vertical; building; industry; ot-aware security fabric
+Equipment,Devices and Verticals,Equipment,y,vertical; building; industry; ot-aware security fabric
+Extended Fabric Ecosystem,Devices and Verticals,Extended-Fabric-Ecosystem,y,fabric; connector; devops; api
+Fabric API,Devices and Verticals,Fabric-API,y,fabric; connector; devops; api
+Finance,Devices and Verticals,Finance,y,vertical; building; industry
+Finance ATM,Devices and Verticals,Finance-ATM,y,vertical; building; industry; finance; atm; ot-aware security fabric; card
+Food Manufacturing,Devices and Verticals,Food-Manufacturing,y,vertical; building; industry; ot-aware security fabric
+Government,Devices and Verticals,Government,y,buildings; locations; vertical; ot-aware security fabric
+HMI screen,Devices and Verticals,HMI-screen,y,devices; hmi; human-machine interface; computer; screen
+Hard Drive,Devices and Verticals,Hard-Drive,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Headquarters,Devices and Verticals,Headquarters,y,buildings; locations; vertical; ot-aware security fabric
+Healthcare,Devices and Verticals,Healthcare,y,vertical; building; industry; ot-aware security fabric
+Healthcare Medical Apps,Devices and Verticals,Healthcare-Medical-Apps,y,vertical; building; industry; healthcare app; ot-aware security fabric
+Hospital,Devices and Verticals,Hospital,y,buildings; locations; vertical; ot-aware security fabric
+Hospitality,Devices and Verticals,Hospitality-Bed,y,vertical; building; industry; hotel; ot-aware security fabric
+Hospitality Bell,Devices and Verticals,Hospitality-Bell,y,vertical; building; industry; hospitality; bell
+Hydro,Devices and Verticals,Hydro,y,vertical; building; industry; ot-aware security fabric
+ITSM,Devices and Verticals,ITSM,y,fabric; connector; devops; api
+IaaS Visibility,Devices and Verticals,IaaS-Visibility,y,fabric; connector; devops; api
+Industrial Control,Devices and Verticals,Industrial-Control,y,vertical; building; industry; ot-aware security fabric; valve
+Industry Events,Devices and Verticals,Industry-Events,y,services; technology; network; generic
+Industry Response,Devices and Verticals,Industry-Response,y,services; technology; network; generic
+Insurance,Devices and Verticals,Insurance,y,vertical; building; industry
+Kiosk,Devices and Verticals,Kiosk,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+LAN-WAN optimization,Devices and Verticals,LAN-WAN-optimization,y,lan; wan; network
+Laptop,Devices and Verticals,Laptop,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; laptop.svg
+Manufacturing,Devices and Verticals,Manufacturing,y,buildings; locations; vertical; ot-aware security fabric
+Maritime,Devices and Verticals,Maritime,y,vertical; building; industry; ot-aware security fabric
+Medium Business,Devices and Verticals,Medium-Business,y,buildings; locations; vertical
+Mid-Enterprise,Devices and Verticals,Mid-Enterprise,y,buildings; locations; vertical
+Mobile,Devices and Verticals,Mobile,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Multi-User,Devices and Verticals,Multi-User,y,services; technology; network; generic
+OT People,Devices and Verticals,OT-People,y,vertical; building; industry; ot-aware security fabric; workers
+Oil Barrel,Devices and Verticals,Oil-Barrel,y,vertical; building; industry; oil; ot-aware security fabric
+Oil Can,Devices and Verticals,Oil-Can,y,vertical; building; industry; ot-aware security fabric
+Oil Rig,Devices and Verticals,Oil-Rig,y,ot
+PIN Pad,Devices and Verticals,PIN-Pad,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+PLC,Devices and Verticals,PLC,y,chip; circuitboard
+Pharma,Devices and Verticals,Pharma,y,vertical; building; industry; pharmaceutical; ot-aware security fabric
+Phone,Devices and Verticals,Phone,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Podcast,Devices and Verticals,Podcast,y,services; technology; network; generic
+Point of Sale,Devices and Verticals,Point-of-Sale,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Point of Sale Machine,Devices and Verticals,Point-of-Sale-Machine,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices; point of sale
+Power Plant,Devices and Verticals,Power-Plant,y,buildings; locations; vertical; ot-aware security fabric
+Power Tower,Devices and Verticals,Power-Tower,y,vertical; building; industry; power; power line; ot-aware security fabric
+Printer,Devices and Verticals,Printer,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+ROI assets,Devices and Verticals,ROI-assets,y,marketing
+Residential,Devices and Verticals,Residential,y,buildings; locations; vertical; ot-aware security fabric
+Retail,Devices and Verticals,Retail,y,vertical; building; industry; ot-aware security fabric
+Retail Food,Devices and Verticals,Retail-Food,y,vertical; building; industry; ot-aware security fabric
+"Retail, Large",Devices and Verticals,Retail-Large,y,buildings; locations; vertical; retail; large; ot-aware security fabric
+"Retail, Small",Devices and Verticals,Retail-Small,y,buildings; locations; vertical; retail; small; ot-aware security fabric
+Robotic Arm,Devices and Verticals,Robotic-Arm,y,buildings; locations; vertical; ot-aware security fabric
+SASE,Devices and Verticals,SASE,y,fabric; connector; devops; api; unified sase
+"SDN, Dynamic SDN Policy",Devices and Verticals,SDN%2C-Dynamic-SDN-Policy,y,fabric; connector; devops; api; sdn
+SSO/Indentity,Devices and Verticals,SSO-Indentity,y,fabric; connector; devops; api; sso identity
+Safe,Devices and Verticals,Safe,y,vertical; building; industry; ot-aware security fabric
+School,Devices and Verticals,School,y,buildings; locations; vertical
+Secure Mobile Device,Devices and Verticals,Secure-Mobile-Device,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; mobile
+Security Camera,Devices and Verticals,Security-Camera,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; camera
+Service Provider,Devices and Verticals,Service-Provider,y,buildings; locations; vertical; service provider.svg
+Single-User,Devices and Verticals,Single-User,y,services; technology; network; generic
+Small Business,Devices and Verticals,Small-Business,y,buildings; locations; vertical
+Smart Car,Devices and Verticals,Smart-Car,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; car; ot-aware security fabric
+Smart Glasses,Devices and Verticals,Smart-Glasses,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; vr; headset
+Smart Home,Devices and Verticals,Smart-Home,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; house; ot-aware security fabric
+Smart Medical Device,Devices and Verticals,Smart-Medical-Device,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; medical; blood bag; ot-aware security fabric
+Smartwatch,Devices and Verticals,Smartwatch,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; watch
+Smokestack,Devices and Verticals,Smokestack,y,vertical; building; industry; ot-aware security fabric
+Stadium,Devices and Verticals,Stadium,y,buildings; locations; vertical; stadium.svg; ot-aware security fabric
+Surveillance Camera,Devices and Verticals,Surveillance-Camera,y,vertical; building; industry; surveillance-camera; ot-aware security fabric
+Tablet,Devices and Verticals,Tablet,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Theme Park,Devices and Verticals,Theme-Park,y,buildings; locations; vertical; ot-aware security fabric
+Threat Feeds,Devices and Verticals,Threat-Feeds,y,fabric; connector; devops; api
+Transportation Plane,Devices and Verticals,Transportation-Plane,y,vertical; building; industry; plane; ot-aware security fabric
+Transportation Train,Devices and Verticals,Transportation-Train,y,vertical; building; industry; train; ot-aware security fabric
+Transportation Truck,Devices and Verticals,Transportation-Truck,y,vertical; building; industry; truck; ot-aware security fabric
+University,Devices and Verticals,University,y,buildings; locations; vertical; ot-aware security fabric
+Waste Water,Devices and Verticals,Waste-Water,y,vertical; building; industry; ot-aware security fabric
+Water,Devices and Verticals,Water,y,vertical; building; industry; ot-aware security fabric
+Wifi,Devices and Verticals,Wifi-Generic,y,secure connectivity; services; technology; network; generic
+Wind Turbines,Devices and Verticals,Wind-Turbines,y,vertical; building; industry; ot-aware security fabric
+Wireless Appliance,Devices and Verticals,Wireless-Appliance,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; appliance; ot-aware security fabric
+Wireless Controller,Devices and Verticals,Wireless-Controller,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; controller; ot-aware security fabric
+Wireless Door,Devices and Verticals,Wireless-Door,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; doorhandle; ot-aware security fabric
+Wireless Fridge,Devices and Verticals,Wireless-Fridge,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; fridge; ot-aware security fabric
+Wireless Lightbulb,Devices and Verticals,Wireless-Lightbulb,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; lightbulb
+Wireless PIN Pad,Devices and Verticals,Wireless-PIN-Pad,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices
+Wireless Printer,Devices and Verticals,Wireless-Printer,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; printer
+Wireless Roomba,Devices and Verticals,Wireless-Roomba,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; roomba
+Wireless Speaker,Devices and Verticals,Wireless-Speaker,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; speaker
+Wireless Thermostat,Devices and Verticals,Wireless-Thermostat,y,ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; thermostat; ot-aware security fabric
+balance,Devices and Verticals,balance,y,marketing
+blog,Devices and Verticals,blog,y,marketing; asset
+bluetooth,Devices and Verticals,bluetooth,y,devices; mobile
+calendar,Devices and Verticals,calendar-tool,y,services; technology; network; generic; tools
+calendar,Devices and Verticals,calendar-marketing,y,digital; content; marketing
+cert,Devices and Verticals,cert,y,secure networking; sdn; external; generic technology; certificate; certification
+content,Devices and Verticals,content,y,digital; media
+dart board,Devices and Verticals,dart-board,y,secure networking; sdn; external; generic technology; dart; target
+digital sales,Devices and Verticals,digital-sales,y,marketing
+ebooks,Devices and Verticals,ebooks,y,marketing; asset; ebook
+infographs,Devices and Verticals,infographs,y,marketing; asset; infograph
+marketing pipeline,Devices and Verticals,marketing-pipeline,y,marketing; pipeline
+marketing priority,Devices and Verticals,marketing-priority,y,marketing; priority
+picture,Devices and Verticals,picture,y,image; landscape
+playbook,Devices and Verticals,playbook,y,marketing; asset
+playing field,Devices and Verticals,playing-field,y,marketing
+ship,Devices and Verticals,ship,y,maritime; sea
+stream,Devices and Verticals,stream-media,y,devices; digital; media
+up sell,Devices and Verticals,up-sell,y,marketing
+5G,Form Factors,5G,y,core; chip; sdn
+ASIC,Form Factors,ASIC,y,core; chip; sdn
+Advanced PLC,Form Factors,Advanced-PLC,n,product; operational technology; ot
+CPU,Form Factors,CPU,y,core; chip; sdn
+"CPU Chip, Generic",Form Factors,CPU-Chip,y,product; chip; cpu; compute; square
+Carrier Class,Form Factors,Carrier-Class,y,product; carrier; antenna; signal; tower
+Cloud,Form Factors,Cloud,y,product
+"Data Center, generic",Form Factors,Data-Center,y,product; chip; data center; data stack
+"FortiAP, Indoor",Form Factors,Indoor-FAP,n,hardware; access point; sdn; external; secure connectivity; product; indoor-fap
+"FortiAP, Indoor Antenna",Form Factors,Indoor-FAP-Antenna,n,hardware; access point; sdn; external; secure connectivity; product; indoor-fap-antenna
+"FortiAP, Outdoor",Form Factors,Outdoor-FAP,n,hardware; remote; access point; sdn; external; secure connectivity; product; outdoor-fap; ot-aware security fabric
+"FortiAP, Remote",Form Factors,Remote-FAP,n,hardware; rugged; access point; sdn; external; secure connectivity; product; remote-fap; wfh
+"FortiAP, Rugged Outdoor",Form Factors,Rugged-Outdoor-FAP,n,hardware; rugged; access point; sdn; external; secure connectivity; product; rugged-outdoor-fap; ot-aware security fabric
+FortiExtender-Appliance,Form Factors,FortiExtender-Appliance,y,hardware; extender; appliance; antenna box; sdn; external; secure networking; products; fortiextender appliance
+FortiExtender-Vehicle,Form Factors,FortiExtender-Vehicle,n,hardware; extender; appliance; antenna box; sdn; external; secure networking; product; fortiextender; vehicle
+"FortiGate Family, 1u",Form Factors,1u,n,hardware; sdn; external; secure networking; product; 1u
+"FortiGate Family, 2u",Form Factors,2u,n,hardware; sdn; external; secure networking; product; 2u
+"FortiGate Family, 3u",Form Factors,3u,n,hardware; sdn; external; secure networking; product; 3u
+"FortiGate Family, 5u",Form Factors,5u,n,hardware; sdn; external; secure networking; product; 5u
+"FortiGate Family, 6u",Form Factors,6u,n,hardware; sdn; external; secure networking; product; 6u
+"FortiGate Family, 8u",Form Factors,8u,n,hardware; sdn; external; secure networking; product; 8u
+"FortiGate Family, Desktop",Form Factors,FortiGate-Desktop,n,hardware; sdn; external; secure networking; product; fortigate-desktop; router
+FortiOS 5.4,Form Factors,FOS-5.4,y,core; chip; sdn; external; fos-5.4; operating system
+FortiOS 5.6,Form Factors,FOS-5.6,y,core; chip; sdn; external; fos-5.6; operating system
+FortiOS 6.0,Form Factors,FOS-6.0,y,core; chip; sdn; external; fos-6.0; operating system
+FortiOS 6.2,Form Factors,FOS-6.2,y,core; chip; sdn; external; fos-6.2; operating system
+FortiOS 6.4,Form Factors,FOS-6.4,y,core; chip; sdn; external; fos-6.4; operating system
+FortiOS 7.0,Form Factors,FOS-7.0,y,core; chip; sdn; external; fos-7.0; operating system
+FortiOS 7.2,Form Factors,FOS-7.2,y,core; chip; sdn; external; fos-7.2; operating system
+FortiOS 7.4,Form Factors,FOS-7.4,y,core; chip; sdn; external; fos-7.4; operating system
+FortiOS 7.6,Form Factors,FOS-7.6,y,core; chip; sdn; fos-7.6; operating system
+FortiOS 8.0,Form Factors,FOS-8.0,y,core; chip; sdn; fos-8.0; operating system
+"FortiOS, Generic",Form Factors,FortiOS,y,core; chip; sdn; external; fortios; operating system
+FortiRugged Extender,Form Factors,FortiRugged-Extender,y,hardware; extender; appliance; antenna box; sdn; external; secure connectivity; product; ot-aware security fabric; rugged
+HMI,Form Factors,HMI,n,product; operational technology; ot
+"NGFW, Ruggedized",Form Factors,NGFW-R,y,product; rugged; firewall
+"Product, Appliance",Form Factors,Appliance,n,hardware; sdn; external; secure networking; product; appliance
+"Product, Cloud",Form Factors,Cloud-P,n,software; sdn; external; secure networking; product; cloud-p; cloud
+"Product, Container",Form Factors,Container,n,hardware; sdn; external; secure networking; product; container; crate
+"Product, Hosted",Form Factors,Hosted,n,software; sdn; external; secure networking; product; hosted
+"Product, Software",Form Factors,Software,n,product; software
+"Product, VM",Form Factors,VM,n,product; software; form factor; virtual machine; vm
+SP2,Form Factors,SP2,y,core; chip; sdn; soc2
+SP3,Form Factors,SP3,y,core; chip; sdn; soc3
+SP4,Form Factors,SP4,y,core; chip; sdn; soc4
+SP5,Form Factors,SP5,y,core; chip; sdn; soc4
+"SPU, CP10",Form Factors,CP10,y,core; chip; sdn; cp10
+"SPU, CP8",Form Factors,CP8,y,core; chip; sdn; cp8
+"SPU, CP9",Form Factors,CP9,y,core; chip; sdn; cp9
+"SPU, DP",Form Factors,DP,y,core; chip; sdn; dp
+"SPU, DP2",Form Factors,DP2,y,core; chip; sdn; dp2
+"SPU, DP3",Form Factors,DP3,y,core; chip; sdn; dp3
+"SPU, DPx",Form Factors,DPx,y,core; chip; sdn; dpx
+"SPU, NP6",Form Factors,NP6,y,core; chip; sdn; np6
+"SPU, NP7",Form Factors,NP7,y,core; chip; sdn; np7
+"SPU, TP2",Form Factors,TP2,y,core; chip; sdn; tp2
+Safety PLC,Form Factors,Safety-PLC,n,product; operational technology; ot
+"Switch, Ruggedized",Form Factors,Switch-R,y,product; rugged; switch; box
+XP1,Form Factors,XP1,y,core; chip; sdn
+cFOS,Form Factors,cFOS,y,core; chip; sdn
+vSPU,Form Factors,vSPU,y,core; chip; sdn
+3cx Supply Chain,FortiGuard Services,3cx-Supply-Chain,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; mobile
+AI Threat Attacks,FortiGuard Services,AI-Threat-Attacks,y,fortiguard; fortiguard labs
+AMP,FortiGuard Services,AMP,y,fortiguard; fortiguard labs
+AV,FortiGuard Services,AV,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Active Exploitation Camera System,FortiGuard Services,Active-Exploitation-Camera-System,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; camera
+Adobe ColdFusion Access,FortiGuard Services,Adobe-ColdFusion-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Adobe ColdFusion Deserialization,FortiGuard Services,Adobe-ColdFusion-Deserialization,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Adult Content,FortiGuard Services,Adult-Content,y,services; threats; management; outbreak; outbreak alert
+Advanced Threat,FortiGuard Services,Advanced-Threat,y,fortiguard; fortiguard labs; threat intelligence; threats; tank
+Advanced Threat Protection,FortiGuard Services,Advanced-Threat-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Akira Ransomware,FortiGuard Services,Akira-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Analyzing Emotet Activity,FortiGuard Services,Analyzing-Emotet-Activity,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; malware
+Androxgh0st,FortiGuard Services,Androxgh0st,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Anonymous Hacker Group,FortiGuard Services,Anonymous-Hacker-Group,y,services; threats; management; outbreak; outbreak alert
+Anti-Flood Attack Protection,FortiGuard Services,Anti-Flood-Attack-Protection,y,fortiguard; fortiguard labs; threat intelligence; threats
+Antispam,FortiGuard Services,Antispam,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Apache RocketMQ,FortiGuard Services,Apache-RocketMQ,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; rocket
+Application Control,FortiGuard Services,Application-Control,y,fortiguard; fortiguard labs; threat intelligence; threats; settings
+Application Shield,FortiGuard Services,Application-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Application-Gear,FortiGuard Services,Application-Gear,y,fortiguard; fortiguard labs; threat intelligence; threats; application
+Artificial Intelligence,FortiGuard Services,Artificial-Intelligence,y,services; threats; management; outbreak; outbreak alert
+Artificial Neural Network-Deep Learning,FortiGuard Services,Artificial-Neural-Network-Deep-Learning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Asset Discovery,FortiGuard Services,Asset-Discovery,y,fortiguard; fortiguard labs
+Attack Surface Security Service,FortiGuard Services,Attack-Surface-Security-Service,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Authentication Bypass,FortiGuard Services,Authentication-Bypass,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+AvosLocker,FortiGuard Services,AvosLocker,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+Bitcoin Mining,FortiGuard Services,Bitcoin-Mining,y,services; threats; management; outbreak; outbreak alert
+Black Basta,FortiGuard Services,Black-Basta,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; cubes
+BlackCat,FortiGuard Services,BlackCat,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; code
+Blackbyte Ransomware,FortiGuard Services,Blackbyte-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Botnet,FortiGuard Services,Botnet,y,fortiguard; fortiguard labs; threat intelligence; threats
+Broken Troubleshooting,FortiGuard Services,Broken-Troubleshooting,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tools
+C2,FortiGuard Services,C2,y,fortiguard; fortiguard labs; threat intelligence; core elements
+CASB,FortiGuard Services,CASB,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; unified sase
+CONTI Ransomware,FortiGuard Services,CONTI-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+Click Protect,FortiGuard Services,Click-Protect,y,fortiguard; fortiguard labs; threat intelligence; threats; shield; button
+Content Disarm and Reconstruction,FortiGuard Services,Content-Disarm-and-Reconstruction,y,fortiguard; fortiguard labs; threat intelligence; threats; document
+Cosmic Energy,FortiGuard Services,Cosmic-Energy,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ot-aware security fabric; power
+Credential Stuffing Service,FortiGuard Services,Credential-Stuffing-Service,y,fortiguard; fortiguard labs; threat intelligence; threats; password
+Credential Stuffing Shield,FortiGuard Services,Credential-Stuffing-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Cuba,FortiGuard Services,Cuba,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+DDoS,FortiGuard Services,DDoS,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall
+DLP,FortiGuard Services,DLP,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; fortiproxy; unified sase
+DNS,FortiGuard Services,DNS,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Darkside,FortiGuard Services,Darkside,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock
+DearCry,FortiGuard Services,DearCry,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; eye
+Domain Reputation Service for FortiDDoS,FortiGuard Services,Domain-Reputation-Service-for-FortiDDoS,y,fortiguard; fortiguard labs; threat intelligence; threats; web
+Doman Reputation Shield,FortiGuard Services,Doman-Reputation-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Enterprise Protection,FortiGuard Services,Enterprise-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Expert Systems,FortiGuard Services,Expert-Systems,y,fortiguard; fortiguard labs; threat intelligence; threats
+F5,FortiGuard Services,F5,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; skull
+Flood Attack,FortiGuard Services,Flood-Attack,y,fortiguard; fortiguard labs; threat intelligence; threats
+Follina,FortiGuard Services,Follina,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; malware
+FortiAI Protect,FortiGuard Services,FortiAI-Protect,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; security; fortiai; protect
+FortiCare,FortiGuard Services,FortiCare,y,fortiguard; fortiguard labs; threat intelligence; core elements
+FortiGate AI-powered Security Bundles,FortiGuard Services,FortiGate-AI-powered-Security-Bundles,y,fortiguard; fortiguard labs; threat intelligence; threats
+FortiGuard AI-Powered Services,FortiGuard Services,FortiGuard-AI-Powered-Services,y,fortiguard; ai-powered services; sheild
+FortiGuard Labs,FortiGuard Services,FortiGuard-Labs,y,fortiguard; threat intelligence; threats
+FortiGuard Service Bundle,FortiGuard Services,FortiGuard-Service-Bundle,y,fortiguard; fortiguard labs; threat intelligence; core elements
+FortiShield Bot Mitigation,FortiGuard Services,FortiShield-Bot-Mitigation,y,services; cloud services; cloud products
+GPT,FortiGuard Services,GPT,y,fortiguard; fortiguard labs; threat intelligence; threats
+Generic Known Threat,FortiGuard Services,Generic-Known-Threat,y,services; threats; management; outbreak; outbreak alert
+Generic Unknown Threat,FortiGuard Services,Generic-Unknown-Threat,y,services; threats; management; outbreak; outbreak alert
+Gootloader,FortiGuard Services,Gootloader,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hook
+Guard Miner,FortiGuard Services,Guard-Miner,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; pickaxe
+HIVE Nightmare,FortiGuard Services,HIVE-Nightmare,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Hack Tool,FortiGuard Services,Hack-Tool,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tool
+Hacker,FortiGuard Services,Hacker,y,fortiguard; fortiguard labs; threat intelligence; threats
+Heart Bleed,FortiGuard Services,Heart-Bleed,y,services; threats; management; outbreak; outbreak alert
+HelloKitty-Ransomware,FortiGuard Services,HelloKitty-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hellokitty
+HermeticWiper,FortiGuard Services,HermeticWiper,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; disc
+IBM CEV,FortiGuard Services,IBM-CEV,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; laptop
+IL CASB,FortiGuard Services,IL-CASB,y,fortiguard; fortiguard labs; threat intelligence; core elements; sase; unified sase
+IL MPS,FortiGuard Services,IL-MPS,y,fortiguard; il-mps
+IL Sandbox,FortiGuard Services,IL-Sandbox,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IP Reputation,FortiGuard Services,IP-Reputation,y,fortiguard; fortiguard labs; threat intelligence; threats
+IP Reputation Shield,FortiGuard Services,IP-Reputation-Shield,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IPS,FortiGuard Services,IPS,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Impersonation Analysis,FortiGuard Services,Impersonation-Analysis,y,services; threats; management; outbreak; outbreak alert
+Indicators of Compromise,FortiGuard Services,Indicators-of-Compromise,y,fortiguard; fortiguard labs; threat intelligence; threats; footprints; magnifying glass; investigate
+IoC,FortiGuard Services,IoC,y,fortiguard; fortiguard labs; threat intelligence; core elements
+IoT,FortiGuard Services,IoT,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Ivanti Endpoint Manager Mobile,FortiGuard Services,Ivanti-Endpoint-Manager-Mobile,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+KASEYA VSA,FortiGuard Services,KASEYA-VSA,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Lemon Duck,FortiGuard Services,Lemon-Duck,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Link Archer,FortiGuard Services,Link-Archer,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+LockBit Ransomware,FortiGuard Services,LockBit-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Log4j,FortiGuard Services,Log4j,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+LokiBot Infostealer,FortiGuard Services,LokiBot-Infostealer,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+MOVEit,FortiGuard Services,MOVEit,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+MSHTML Vulnerability,FortiGuard Services,MSHTML-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; shield
+Machine Learning,FortiGuard Services,Machine-Learning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Machine Learning Poisoning,FortiGuard Services,Machine-Learning-Poisoning,y,services; threats; management; outbreak; outbreak alert
+Machine to Machine,FortiGuard Services,Machine-to-Machine-Attack,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malicious App,FortiGuard Services,Malicious-App,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malicious Code,FortiGuard Services,Malicious-Code,y,services; threats; management; outbreak; outbreak alert
+Malicious URL,FortiGuard Services,Malicious-URL,y,fortiguard; fortiguard labs; threat intelligence; threats
+Malware,FortiGuard Services,Malware,y,fortiguard; fortiguard labs; threat intelligence; threats
+MicroBackdoor Remote Access,FortiGuard Services,MicroBackdoor-Remote-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; door
+Microsoft Sharepoint Vulnerability,FortiGuard Services,Microsoft-Sharepoint-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Mortal Kombat,FortiGuard Services,Mortal-Kombat,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; skull
+Msdt Follina,FortiGuard Services,Msdt-Follina,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+NLP Machine Translation,FortiGuard Services,NLP-Machine-Translation,y,fortiguard; fortiguard labs; threat intelligence; threats
+NLP Text Generation,FortiGuard Services,NLP-Text-Generation,y,fortiguard; fortiguard labs; threat intelligence; threats
+NOC-SOC Service,FortiGuard Services,NOC-SOC-Service,y,fortiguard; fortiguard labs; threat intelligence; threats; noc-soc
+Natural Language Processing,FortiGuard Services,Natural-Language-Processing,y,fortiguard; fortiguard labs; threat intelligence; threats
+OT,FortiGuard Services,OT,y,fortiguard; fortiguard labs; threat intelligence; core elements; ot-aware security fabric
+Outbreak Detection,FortiGuard Services,Outbreak-Detection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+PSIRT issues,FortiGuard Services,PSIRT-issues,y,fortiguard; fortiguard labs; threat intelligence; threats
+PaperCut MF,FortiGuard Services,PaperCut-MF,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; scissors
+Partnerships,FortiGuard Services,Partnerships,y,services; technology; network; generic
+Phishing,FortiGuard Services,Phishing,y,fortiguard; fortiguard labs; threat intelligence; threats; email
+Planning,FortiGuard Services,Planning,y,fortiguard; fortiguard labs; threat intelligence; threats
+Prestige,FortiGuard Services,Prestige,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; gem
+Print Nightmare,FortiGuard Services,Print-Nightmare,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; printer
+Proxy Execution,FortiGuard Services,Proxy-Execution,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; laptop
+Quantum Safe,FortiGuard Services,Quantum-Safe,y,fortiguard; fortiguard labs
+RCE Microsoft Vulnerability,FortiGuard Services,RCE-Microsoft-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+REvil Ransomware,FortiGuard Services,REvil-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; lock; datacenter
+Ransomware,FortiGuard Services,Ransomware,y,services; threats; management; outbreak; outbreak alert
+Raspberry Robin,FortiGuard Services,Raspberry-Robin,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+RedLine,FortiGuard Services,RedLine,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Redis,FortiGuard Services,Redis,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Reduce Risk,FortiGuard Services,Reduce-Risk,y,services; threats; management; outbreak; outbreak alert
+Remote Access,FortiGuard Services,Remote-Access,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Rhysida Ransomware,FortiGuard Services,Rhysida-Ransomware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; rhysida
+Robotics,FortiGuard Services,Robotics,y,fortiguard; fortiguard labs; threat intelligence; threats
+Router Malware,FortiGuard Services,Router-Malware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; router
+Sandbox,FortiGuard Services,Sandbox,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Sandbox Cloud,FortiGuard Services,Sandbox-Cloud,y,fortiguard; fortiguard labs; threat intelligence; threats
+Sec Rating,FortiGuard Services,Sec-Rating,y,fortiguard; sec-rating
+Security Rating,FortiGuard Services,Security%20Rating,y,fortiguard; checkmarks; shield
+Snake Malware,FortiGuard Services,Snake-Malware,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; snake
+Solarview Compact Command,FortiGuard Services,Solarview-Compact-Command,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; solar panel
+Speech,FortiGuard Services,Speech,y,fortiguard; fortiguard labs; threat intelligence; threats
+Speech to Text,FortiGuard Services,Speech-to-Text,y,fortiguard; fortiguard labs; threat intelligence; threats
+Spook,FortiGuard Services,Spook,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ghost
+SpringShell,FortiGuard Services,SpringShell,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; app
+Sunburst,FortiGuard Services,Sunburst,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; hacker
+Supervised ML,FortiGuard Services,Supervised-ML,y,fortiguard; fortiguard labs; threat intelligence; threats
+Supply Chain,FortiGuard Services,Supply-Chain,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; phone
+Tesla-malware-attack,FortiGuard Services,Tesla-malware-attack,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; tesla malware
+Text to Speech,FortiGuard Services,Text-to-Speech,y,fortiguard; fortiguard labs; threat intelligence; threats
+ThinkPHP RCE,FortiGuard Services,ThinkPHP-RCE,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; app
+Tools,FortiGuard Services,Tools,y,services; technology; network; generic
+URL,FortiGuard Services,URL,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Unauthorized Access,FortiGuard Services,Unauthorized-Access,y,fortiguard; fortiguard labs; threat intelligence; threats
+Unified Threat Protection,FortiGuard Services,Unified-Threat-Protection,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Unsupervised ML,FortiGuard Services,Unsupervised-ML,y,fortiguard; fortiguard labs; threat intelligence; threats
+VM2 Sandbox,FortiGuard Services,VM2-Sandbox,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+VMware Command Injection Vulnerability,FortiGuard Services,VMware-Command-Injection-Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; syringe
+Video Filtering,FortiGuard Services,Video-Filtering,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Virtual Patching Shield,FortiGuard Services,Virtual-Patching-Shield,y,fortiguard; fortiguard labs
+Virus Outbreak Service,FortiGuard Services,Virus-Outbreak-Service,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vision,FortiGuard Services,Vision,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vision Image Recognition,FortiGuard Services,Vision-Image-Recognition,y,fortiguard; fortiguard labs; threat intelligence; threats
+Vulnerability,FortiGuard Services,Vulnerability,y,fortiguard; fortiguard labs; threat intelligence; threats
+Web Filtering,FortiGuard Services,Web-Filtering,y,fortiguard; fortiguard labs; threat intelligence; core elements
+Windows HTTP,FortiGuard Services,Windows-HTTP,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; worm
+WooCommerce Payments,FortiGuard Services,WooCommerce-Payments,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; pos
+Worms,FortiGuard Services,Worms,y,fortiguard; fortiguard labs; threat intelligence; threats
+Zepplin,FortiGuard Services,Zepplin,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+Zero Day,FortiGuard Services,Zero-Day,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; ot-aware security fabric
+Zero Day Exploit,FortiGuard Services,Zero-Day-Exploit,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; zero day; ot-aware security fabric; app
+Zoho RCE,FortiGuard Services,Zoho-RCE,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; datacenter
+Zombie,FortiGuard Services,Zombie,y,services; threats; management; outbreak; outbreak alert
+Zyxel Router Command,FortiGuard Services,Zyxel-Router-Command,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; syringe
+Zyxell Firewall,FortiGuard Services,Zyxell-Firewall,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert
+icedID,FortiGuard Services,icedID,y,fortiguard; fortiguard labs; threat intelligence; outbreak alert; robot
+inside game,FortiGuard Services,inside-game,y,fortiguard; fortiguard labs; threat intelligence; threats; hacker
+Fortinet Logo RGB Black,Logos,Fortinet-logo-rgb-black,y,corporate; logo
+Fortinet Logo RGB Black Red,Logos,Fortinet-logo-rgb-black-red,y,corporate; logo
+Fortinet Logomark RGB Black,Logos,Fortinet-logomark-rgb-black,y,corporate; logo
+Fortinet Logomark RGB Red,Logos,Fortinet-logomark-rgb-red,y,corporate; logo
+FortiGuard,Pillars,FortiGuard,y,fortiguard services; fortiguard labs; threat intelligence; core elements; shield
+SASE Firewall,Pillars,SASE-Firewall,y,pillar; security fabric
+Secure Networking,Pillars,Secure-Networking,y,pillar; security fabric; cube
+Security Fabric,Pillars,Security-Fabric,y,pillar; circle
+Security Operations,Pillars,Security-Operations,y,pillar; security fabric; ai-powered secops; shield
+Unified SASE,Pillars,Unified-SASE,y,pillar; security fabric
+OT Security Platform,Platforms,platform-OT-Security,y,pillar; platform; ot security; operational technology; gear
+platform-AI Driven Technologies,Platforms,platform-AI-Driven-Technologies,y,pillar; platform; ai driven technologies; brain; machine
+platform-Ecosystem,Platforms,platform-Ecosystem,y,pillar; platform; ecosystem; logomark
+platform-FortiCloud,Platforms,platform-FortiCloud,y,pillar; platform; forticloud; software; cloud; logomark
+platform-FortiPoints,Platforms,platform-FortiPoints,y,pillar; platform; fortipoints; logomark; money
+ATP Firewall,Secure Networking,ATP-Firewall,y,solution; deployment; atp; firewall; advanced threat protection
+Accelerated Implementation,Secure Networking,Accelerated-Implementation,y,services; forticare; support
+Account,Secure Networking,Account,y,services; forticare; support
+Agreement,Secure Networking,Agreement,y,services; forticare; support
+Better Application Experience,Secure Networking,Better-Application-Experience,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; vxlan-firewall
+Bottleneck,Secure Networking,Bottlenecking,y,sdn; external; generic technology; better-application-experience
+Business Continuity,Secure Networking,Business-Continuity,y,sdn; external; generic technology; bottlenecking
+Carrier Class Firewall,Secure Networking,Carrier-Class-Firewall,y,solution; deployment; firewall; signal tower
+Cloud Firewall,Secure Networking,Cloud-Firewall,y,solution; deployment; firewall
+Connections/sec,Secure Networking,Connections-Per-Sec,y,sdn; external; generic technology; connections-per-sec
+Consolidation,Secure Networking,Consolidation,y,sdn; external; generic technology
+Convergence,Secure Networking,Convergence,y,sdn; external; generic technology
+Customized,Secure Networking,Customized,y,services; forticare; support
+Customized Care,Secure Networking,Customized-Care,y,services; forticare; support
+Data Center Firewall,Secure Networking,Data-Center-Firewall,y,solution; deployment; data center; data stack
+Database Protection,Secure Networking,Database-Protection,y,services; service providers; csp; network elements; database
+Device,Secure Networking,Device,y,services; forticare; support
+Distributed Firewall,Secure Networking,Distributed-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall
+ENT Firewall,Secure Networking,ENT-Firewall,y,solution; deployment; enterprise firewall; brick
+Elephant Flow,Secure Networking,Elephant-Flow,y,hybrid mesh firewall; sdn; external; generic technology; elephant-flow
+Enterprise,Secure Networking,Enterprise,y,devices and verticals; buildings; locations; vertical
+Evolve,Secure Networking,Evolve,y,services; forticare; support
+"Firewall, Generic",Secure Networking,Firewall,y,hybrid mesh firewall; sdn; external; generic technology; firewall
+Flame,Secure Networking,Flame,y,hybrid mesh firewall; sdn; external; generic technology
+FortiAIGate,Secure Networking,FortiAIGate,y,fortigate; ai; ai gate
+FortiAIOps,Secure Networking,FortiAIOps,y,product; artificial intelligence; ai operations; brain; circle; squid
+FortiAP,Secure Networking,FortiAP,y,product; access point; signal; wireless; waves
+FortiCamera,Secure Networking,FortiCamera,y,product; hardware; security camera; sentry
+FortiCamera Cloud,Secure Networking,FortiCamera-Cloud,y,services; cloud services; cloud products
+FortiCarrier,Secure Networking,FortiCarrier,y,product; hardware; carrier; squares; sync
+FortiCentral,Secure Networking,FortiCentral,y,
+FortiConverter,Secure Networking,FortiConverter,y,product; converter
+FortiConverter Cloud,Secure Networking,FortiConverter-Cloud,y,services; cloud services; cloud products
+FortiData-Master_FortiCentral,Secure Networking,FortiData,y,fortidata; forticentral; folder; thumbprint; identity; shield
+FortiDrive (Secure Networking),Secure Networking,FortiDrive-Secure-Networking,y,sdn; external; secure networking. fortidrive
+FortiEdge-Cloud,Secure Networking,FortiEdge-Cloud,y,sdn; solution; fortiedge; cloud
+FortiExtender,Secure Networking,FortiExtender,y,product; extender; antenna; boxes; signal
+FortiExtender LAN,Secure Networking,FortiExtender-LAN,y,product; extender; network; antenna; boxes; signal
+FortiFone,Secure Networking,FortiFone,y,product; phone; reciever
+FortiGate,Secure Networking,FortiGate,y,product; firewall; hardware; fire; wall; brick
+FortiGate Cloud,Secure Networking,FortiGate-Cloud,y,product; fortigate; cloud; firewall
+FortiGate-as-a-Service Cloud,Secure Networking,FortiGate-as-a-Service-Cloud,y,fortigate as a service; fgaas
+FortiIsolator,Secure Networking,FortiIsolator,y,product; program; software; isolate; window
+FortiLink,Secure Networking,FortiLink,y,product; link; chain
+FortiLink NAC,Secure Networking,FortiLink-NAC,y,product; fortilink; link; chain; nac; network access control
+FortiManagement-Cloud,Secure Networking,FortiManagement-Cloud,y,fortimanagement cloud; cloud; tick; check; shield; segments
+FortiManager,Secure Networking,FortiManager,y,product; clipboard
+FortiManager-Secure Networking,Secure Networking,FortiManager-Secure-Networking,y,fortimanager secure networking
+FortiManager-as-a-Service,Secure Networking,FortiManager-as-a-Service,y,fortimanager as a service; fmgaas
+FortiMonitor Cloud,Secure Networking,FortiMonitor-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiNAC,Secure Networking,FortiNAC,y,product; software; network access control; radar
+FortiPresence,Secure Networking,FortiPresence,y,product; software; gps; location; signal
+FortiProxy,Secure Networking,FortiProxy,y,product; software; proxy; location protection
+FortiRecorder,Secure Networking,FortiRecorder,y,product; hardware; recorder; recording; square
+FortiSAT,Secure Networking,FortiSAT,y,dialog; person
+FortiSentry,Secure Networking,FortiSentry,y,sdn; external; eye
+FortiSwitch,Secure Networking,FortiSwitch,y,product; software; switch; arrows; cross
+FortiSwitch Manager,Secure Networking,FortiSwitch-Manager,y,clipboard
+FortiSwitch Rugged,Secure Networking,FortiSwitch-Rugged,y,sdn; external; fortiswitch; rugged
+FortiSwitchNMS,Secure Networking,FortiSwitchNMS,y,sdn; external; fortiswtch; nms
+FortiTelemetry,Secure Networking,FortiTelemetry,y,sdn; external; telemetry
+FortiView,Secure Networking,FortiView,y,product; software; chart; graph; visibility; magnifying glass
+FortiVoice,Secure Networking,FortiVoice,y,product; software; voice; call; voicemail; answering; phone
+FortiVoice Cloud,Secure Networking,FortiVoice-Cloud,y,services; cloud services; cloud products
+FortiWiFi,Secure Networking,FortiWiFi,y,product; software; wifi; wireless
+FortiZTP,Secure Networking,FortiZTP,y,ztp
+Four Hour,Secure Networking,Four-Hour,y,services; forticare; support
+Guide,Secure Networking,Guide,y,services; forticare; support
+High Availability,Secure Networking,High-Availability,y,hybrid mesh firewall; sdn; external; generic technology; high-availability
+Hyperscale Applications,Secure Networking,Hyperscale-Applications,y,hybrid mesh firewall; sdn; external; generic technology; hyperscale-applications
+Hyperscale Data Center,Secure Networking,Hyperscale-Data-Center,y,hybrid mesh firewall; sdn; external; generic technology; hyperscale-data-center
+Hyperscale Firewall,Secure Networking,Hyperscale-Firewall,y,solution; deployment; atoms
+IP Address Management,Secure Networking,IP-Address-Management,y,services; operations; operational services
+Increasing Costs,Secure Networking,Increasing-TCO,y,sdn; external; generic technology; increasing-tco
+Internal CSP,Secure Networking,Internal-CSP,y,services; service providers; csp; network elements; database
+Internal Segmentation Firewall,Secure Networking,Internal-Segmentation-Firewall,y,solution; deployment; cells; hive
+LAN Edge Firewall,Secure Networking,LAN-Edge-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; lan-edge-firewall; secure connectivity
+LTE 5g,Secure Networking,LTE-5G,y,sdn; external; generic technology; lte-5g
+LTE/5G Wireless WAN,Secure Networking,LTE-G-Wireless-WAN,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; lte-5g-wireless-wan
+Low Latency,Secure Networking,Low-Latency,y,hybrid mesh firewall; sdn; external; generic technology; low-latency
+Low Latency Firewall,Secure Networking,Low-Latency-Firewall,y,sdn; external; generic technology
+Lower TCO,Secure Networking,Lower-TCO,y,hybrid mesh firewall; sdn; external; generic technology; lower-tco
+MSSPs,Secure Networking,MSSPs,y,services; service providers; csp; network elements; database
+Managed FortiGate Service,Secure Networking,Managed-FortiGate-Service,y,sdn; solution; fortigate manager; cloud
+Many Point Products,Secure Networking,Many-Point-Products,y,sdn; external; generic technology; many-point-products
+Migrate,Secure Networking,Migrate,y,services; forticare; support
+Mobile CSPs,Secure Networking,Mobile-CSPs,y,services; service providers; csp; network elements; database
+NGFW with Services,Secure Networking,NGFW-with-Services,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; ngfw-with-services
+Needs Update,Secure Networking,Needs-Update,y,services; forticare; support
+Network CSPs,Secure Networking,Network-CSPs,y,services; service providers; csp; network elements; database
+"Network Security, Generic",Secure Networking,Network-Security,y,hybrid mesh firewall; sdn; external; generic technology; network-security
+"Next Generation Firewall, Generic",Secure Networking,Next-Generation,y,hybrid mesh firewall; sdn; external; generic technology; next-generation
+Next-Generation Firewall,Secure Networking,Next-Generation-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; next-generation-firewall; sase; unified sase
+OCVPN-Portal Cloud,Secure Networking,OCVPN-Portal-Cloud,y,secure connectivity; services; cloud services; cloud products
+OS Fingerprinting,Secure Networking,OS-Fingerprinting,y,sdn; external; generic technology; os-fingerprinting
+OT Engineer,Secure Networking,OT-Engineer,y,services; forticare; support; ot-aware security fabric engineer; devices and verticals; ot-aware security fabric
+Open Ports,Secure Networking,Open-Ports,y,hybrid mesh firewall; sdn; external; generic technology; open-ports
+Operational Efficiency,Secure Networking,Operational-Efficiency,y,hybrid mesh firewall; sdn; external; generic technology; operational-efficiency; fortimanager
+Optimization,Secure Networking,Optimization,y,services; forticare; support
+Overlay Controller VPN,Secure Networking,Overlay-Controller-VPN,y,network operations; ai; ai-ops; ai-driven; noc; operational services; services
+Overlay Controller VPN Cloud,Secure Networking,Overlay-Controller-VPN-Cloud,y,services; operations; operational services
+PIN Entry,Secure Networking,PIN-Entry,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; devices; pin pad
+Partner CSP,Secure Networking,Partner-CSP,y,services; service providers; csp; network elements; database
+Penetration Testing,Secure Networking,Penetration-Testing,y,services; forticare; support
+Professional Service,Secure Networking,Professional-Service,y,services; forticare; support
+Providers,Secure Networking,Providers,y,services; forticare; support
+RMA 2,Secure Networking,RMA-2,y,services; forticare; support
+Risk Management,Secure Networking,Risk-Management,y,sdn; external; generic technology; risk-management
+Router Firewall,Secure Networking,Router-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; router-firewall
+"Router, generic",Secure Networking,Router,y,hybrid mesh firewall; sdn; external; generic technology; router
+Rugged Firewall,Secure Networking,Rugged-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; router-firewall
+"Rugged, generic",Secure Networking,Rugged,y,sdn; external; generic technology; rugged; ot-aware security fabric; hybrid mesh firewall
+"SD Branch, Generic",Secure Networking,SD-Branch,y,secure connectivity; sdn; external; generic technology; sd-branch; hybrid mesh firewall
+SD-Branch Firewall,Secure Networking,SD-Branch-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; rugged-firewall; ot-aware security fabric
+SMB Firewall,Secure Networking,SMB-Firewall,y,sase; solutions; deployment scenarios; firewall; secure-web-gateway; fortiproxy; proxy; hybrid mesh firewall; unified sase
+SSL Inspection,Secure Networking,SSL-Inspection,y,hybrid mesh firewall; sdn; external; generic technology; ssl-inspection
+SSL Inspection Firewall,Secure Networking,SSL-Inspection-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; smb-firewall
+SSL VPN Firewall,Secure Networking,SSL-VPN-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; ssl-inspection-firewall
+Secure Equipment,Secure Networking,Secure-Equipment,y,services; forticare; support
+Secure RMA,Secure Networking,Secure-RMA,y,services; forticare; support
+Secure VPN Tunnel,Secure Networking,Secure-VPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology; vpn
+"Secure Web Gateway, Generic",Secure Networking,Secure-Web-Gateway-2,y,sase; sdn; external; generic technology; secure-web-gateway-2; fortiproxy; proxy; unified sase
+Security Awareness Training,Secure Networking,Security-Awareness-Training,y,services; fortiguard; security training; security awareness; training
+Security Profiles,Secure Networking,Security-Profiles,y,sdn; external; generic technology; security-profiles
+Segmentation,Secure Networking,Segmentation,y,hybrid mesh firewall; sdn; external; generic technology; ot-aware security fabric
+Server Load Balancing,Secure Networking,Server-Load-Balancing,y,sdn; external; generic technology; server-load-balancing
+Service Provider,Secure Networking,Service-Provider-SP,y,devices and verticals; buildings; locations; vertical; service provider.svg
+Support,Secure Networking,Support,y,services; forticare
+Switching,Secure Networking,Switching,y,sdn; external; generic technology; ot-aware security fabric; secure connectivity
+Traffic Shaping,Secure Networking,Traffic-Shaping,y,sdn; external; generic technology; traffic-shaping; secure connectivity
+Troubleshooting,Secure Networking,Troubleshooting,y,services; forticare; support
+UTP Firewall,Secure Networking,UTP-Firewall,y,solutions; deployment scenarios; firewall; ssl-vpn-firewall
+Unsecure Equipment,Secure Networking,Unsecure-Equipment,y,services; forticare; support
+Updated,Secure Networking,Updated,y,services; forticare; support
+VDOM,Secure Networking,VDOM,y,hybrid mesh firewall; sdn; external; generic technology
+VLAN,Secure Networking,VLAN,y,sdn; external; generic technology
+VPN Firewall,Secure Networking,VPN-Firewall,y,cloud security; solutions; deployment scenarios; firewall; virtual-firewall; hybrid mesh firewall
+VXLAN Firewall,Secure Networking,VXLAN-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; vpn-firewall
+Virtual Firewall,Secure Networking,Virtual-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall; utp-firewall
+Virtual Machine,Secure Networking,Virtual,y,cloud security; sdn; external; generic technology; virtual
+Virtual Patching,Secure Networking,Virtual-Patching,y,sdn; external; generic technology; virtual-patching; ot-aware security fabric
+WAN,Secure Networking,WAN,y,sdn; external; generic technology
+WOC,Secure Networking,WOC,y,sdn; external; generic technology
+"Web Gateway, Generic",Secure Networking,Web-Gateway-Generic,y,sase; sdn; external; generic technology; secure-web-gateway; fortiproxy; proxy; unified sase
+Wireless,Secure Networking,Wireless,y,sdn; external; generic technology
+ZTNA Firewall,Secure Networking,ZTNA-Firewall,y,hybrid mesh firewall; solutions; deployment scenarios; firewall
+optimization,Secure Networking,optimization-support,y,services; forticare; support
+AI App Detection,Security Operations,AI-App-Detection,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; application detection
+AI App Detection and Control,Security Operations,AI-App-Detection-and-Control,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai application control; detection and control
+AI Network Engines,Security Operations,AI-Network-Engines,y,secure connectivity; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+AI Security Engines,Security Operations,AI-Security-Engines,y,security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+AI Threat Hunter,Security Operations,AI-Threat-Hunter,y,ai-powered secops; ai; ai-ops; ai-driven; soc; threats; threat hunter; people
+AI-Enabled Analytics,Security Operations,AI-Enabled-Analytics,y,security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+Adaptive Threat Hunting,Security Operations,Adaptive-Threat-Hunting,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Advanced Email Security,Security Operations,Advanced-Email-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; email
+Advanced Protection,Security Operations,Advanced-Protection,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Agentless,Security Operations,Agentless,y,ai-powered secops; ai; ai-ops; ai-driven; soc; threats; people
+Auto Configuration,Security Operations,Auto-Configuration,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; config
+Automate and Autonomous,Security Operations,Automate-and-Autonomous,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; automate; autonomous
+Automated Alert Triage,Security Operations,Automated-Alert-Triage,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; cloud; forticloud; cloud marketplace
+Browser Extension Risk,Security Operations,Browser-Extension-Risk,y,ai-powered secops; ai; ai-ops; ai-driven; soc; internet; threat
+CDR,Security Operations,CDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CIEM,Security Operations,CIEM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CSPM,Security Operations,CSPM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+CWPP,Security Operations,CWPP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Client Security,Security Operations,Client-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Cloud Threat Detection,Security Operations,Cloud-Threat-Detection,y,cloud security; secops; technology
+Cloud Vulnerability,Security Operations,Cloud-Vulnerability,y,cloud security; secops; technology
+Code Security,Security Operations,Code-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+Collaboration Tool,Security Operations,Collaboration-Tool,y,ai-powered secops; ai; ai-ops; ai-driven; soc; coding
+Collaboration Workspace,Security Operations,Collaboration-Workspace,y,ai-powered secops; ai; ai-ops; ai-driven; soc; coding
+Detect,Security Operations,Detect,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+DevSec Code Security,Security Operations,DevSec-Code-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Email Service Provider,Security Operations,Email-Service-Provider,y,ai-powered secops; ai; ai-ops; ai-driven; soc; email; service provider
+Enhanced Accuracy,Security Operations,Enhanced-Accuracy,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Fabric Automation,Security Operations,Fabric-Automation,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+FortiAI,Security Operations,FortiAI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; assistant; advisor
+FortiAI Secure AI,Security Operations,FortiAI-Secure-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; fortiai; secure ai
+FortiAI-Assist,Security Operations,FortiAI-Assist,y,assist; robot; gpt; assistant
+FortiAnalyzer,Security Operations,FortiAnalyzer,y,cloud security; application security; products; cloud; ot-aware security fabric
+FortiAnalyzer Big Data,Security Operations,FortiAnalyzer-Big-Data,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Cloud,Security Operations,FortiAnalyzer-Cloud,y,ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiAnalyzer Collector,Security Operations,FortiAnalyzer-Collector,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Member,Security Operations,FortiAnalyzer-Member,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAnalyzer Supervisor,Security Operations,FortiAnalyzer-Supervisor,y,ai-powered secops; ai; ai-ops; ai-driven; soc
+FortiAuthenticator,Security Operations,FortiAuthenticator,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiAuthenticator Cloud,Security Operations,FortiAuthenticator-Cloud,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiCART,Security Operations,FortiCART,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiCNAPP,Security Operations,FortiCNAPP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+FortiCNP,Security Operations,FortiCNP,y,cloud security; application security; products; cloud
+FortiCNP Container Guardian,Security Operations,FortiCNP-Container-Guardian,y,cloud security; application security; products; cloud
+FortiCWP Cloud,Security Operations,FortiCWP-Cloud,y,services; cloud services; cloud products
+FortiClient,Security Operations,FortiClient,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; epp; unified sase
+FortiClient EMS,Security Operations,FortiClient-EMS,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; endpoint management; unified sase
+FortiDLP,Security Operations,FortiDLP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; nextdlp; data loss prevention
+FortiDLP Cloud,Security Operations,FortiDLP-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; nextdlp; data loss prevention
+FortiData,Security Operations,FortiData-SecOps,y,star; shield; data
+FortiDeceptor,Security Operations,FortiDeceptor,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiDevSec Cloud,Security Operations,FortiDevSec-Cloud,y,services; cloud services; cloud products
+FortiEAP,Security Operations,FortiEAP,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiEDR,Security Operations,FortiEDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiGuard IR Service,Security Operations,FortiGuard-IR-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services; ot-aware security fabric
+FortiGuard MDR Service,Security Operations,FortiGuard-MDR-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services; ot-aware security fabric
+FortiGuest,Security Operations,FortiGuest,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; forticonnect; unified sase
+FortiHSM,Security Operations,FortiHSM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+FortiIdentity Cloud,Security Operations,FortiIdentity-Cloud,y,fortiidentity; identity; cloud
+FortiInsight,Security Operations,FortiInsight,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products
+FortiInsight Cloud,Security Operations,FortiInsight-Cloud,y,services; cloud services; cloud products
+FortiNDR,Security Operations,FortiNDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiNDR-Cloud,Security Operations,FortiNDR-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; fortindr; cloud; ot-aware security fabric
+FortiPAM,Security Operations,FortiPAM,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiRecon,Security Operations,FortiRecon,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements; ai-powered secops; ai; ai-driven; soc; products; ot-aware security fabric; eye
+FortiResponder Service,Security Operations,FortiResponder-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+FortiSIEM,Security Operations,FortiSIEM,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; visibility; detection; response; ioc; ml; behavior; ueba; ot-aware security fabric
+FortiSIEM Cloud,Security Operations,FortiSIEM-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; visibility; detection; response; ioc; ml; behavior; ueba; ot-aware security fabric
+FortiSOAR,Security Operations,FortiSOAR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; orchestration; automation; ml; ot-aware security fabric
+FortiSOAR Cloud,Security Operations,FortiSOAR-Cloud,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; fortisoar; orchestration; automation; ml; ot-aware security fabric
+FortiSOC,Security Operations,FortiSOC,y,soc; socaas
+FortiSandbox,Security Operations,FortiSandbox,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+FortiSandbox Cloud,Security Operations,FortiSandbox-Cloud,y,services; cloud services; cloud products
+FortiScanner,Security Operations,FortiScanner,y,application security; cloud security; products; cloud
+FortiScanner-Cloud,Security Operations,FortiScanner-Cloud,y,application security; cloud security; products; cloud; fortiscanner cloud
+FortiTIP,Security Operations,FortiTIP,y,fortiguard; fortiguard labs; services
+FortiTester,Security Operations,FortiTester,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+FortiToken,Security Operations,FortiToken,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiToken Cloud,Security Operations,FortiToken-Cloud,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiTrust Identity,Security Operations,FortiTrust-Identity,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified sase
+FortiXDR,Security Operations,FortiXDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; ot-aware security fabric
+Fortinet SOCaaS Cloud,Security Operations,Fortinet-SOCaaS-Cloud,y,services; cloud services; cloud products
+IPS Firewall,Security Operations,IPS-Firewall,y,secure networking; solutions; deployment scenarios; firewall; ips-firewall
+Incident Response Service,Security Operations,Incident-Response-Service,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+Investigate,Security Operations,Investigate,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Kubernetes,Security Operations,Kubernetes,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Managed Detection and Response,Security Operations,Managed-Detection-and-Response,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+Management Tuning,Security Operations,Management-Tuning,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Mature AI,Security Operations,Mature-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security
+Monitoring,Security Operations,Monitoring,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+NDR,Security Operations,NDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+NOC-SOC 1,Security Operations,NOC-SOC-1,y,network operations; services; technology; network; generic
+NOC-SOC 2,Security Operations,NOC-SOC-2,y,network operations; services; technology; network; generic
+NOC-SOC 3,Security Operations,NOC-SOC-3,y,network operations; services; technology; network; generic
+Near Zero False Positive,Security Operations,Near-Zero-False-Positive,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; false positive
+Overwhelmed NOC SOC,Security Operations,Overwhelmed-NOC-SOC,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; noc; overwhelmed
+Policy Creation,Security Operations,Policy-Creation,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; certificate; license
+Predictive and Adaptive,Security Operations,Predictive-and-Adaptive,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; predictive; adaptive
+Print Spooler,Security Operations,Print-Spooler,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Prioritize and Reduce Risk,Security Operations,Prioritize-and-Reduce-Risk,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; prioritize risk; reduce risk
+Real Time Insights,Security Operations,Real-Time-Insights,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; real time; insights
+Respond,Security Operations,Respond,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Root Cause Tracing,Security Operations,Root-Cause-Tracing,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; root cause; tracing
+SOCaaS,Security Operations,SOCaaS,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+Secure Gen AI,Security Operations,Secure-Gen-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; gen ai; generative
+Security Monitoring,Security Operations,Security-Monitoring,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Threat Detection and Response,Security Operations,Threat-Detection-and-Response,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Virtual Security Analyst,Security Operations,Virtual-Security-Analyst,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology
+Vulnerabilities in AI,Security Operations,Vulnerabilities-in-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai vulnerability; vulnerabilities; vulnerable
+Vulnerability Assessment,Security Operations,Vulnerability-Assessment,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Vulnerability Management,Security Operations,Vulnerability-Management,y,ai-powered secops; ai; ai-ops; ai-driven; soc; products; lacework
+Vulnerability Scan,Security Operations,Vulnerability-Scan,y,ai-powered secops; ai; ai-ops; ai-driven; soc; services
+Weaponization of AI,Security Operations,Weaponization-of-AI,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; ai weaponization
+Workplace Security,Security Operations,Workplace-Security,y,ai-powered secops; ai; ai-ops; ai-driven; soc; security; workspace security
+XDR,Security Operations,XDR,y,ai-powered secops; ai; ai-ops; ai-driven; soc; technology; ot-aware security fabric
+2FA,Unified SASE,2FA,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+API,Unified SASE,API,y,services; technology; network; generic; tools
+API Security,Unified SASE,API-Security,y,services; technology; network; generic; tools
+Account Takeover,Unified SASE,Account-Takeover,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threats
+Application Enhancement,Unified SASE,Application-Enhancement,y,secure networking; sdn; external; products
+"Application Security, Generic",Unified SASE,Application-Security-Generic,y,cloud security; application security; technology; gear
+"Application, Generic",Unified SASE,Application-Generic,y,cloud security; application security; solutions; deployment scenarios; application; gear
+Azure vWAN,Unified SASE,Azure-vWAN,y,cloud security; application security; products; cloud
+Browser Extension Risks,Unified SASE,Browser-Extension-Risks,y,cloud security; app security; program; browser; extension; puzzle
+Browser Security,Unified SASE,Browser-Security,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; web
+CA Server,Unified SASE,CA-Server,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+CASB Firewall,Unified SASE,CASB-Firewall,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall; ssl-vpn-firewall; sase
+CTAP,Unified SASE,CTAP,y,cloud security; application security; technology; clipboard
+Cloud,Unified SASE,Cloud%20Platform,y,cloud security; forticloud; cloud platform; gui
+"Cloud Application Security, Generic",Unified SASE,Cloud-Application-Security-Generic,y,cloud security; application security; technology; cloud application security; gear
+"Cloud Based Operational Service, Generic",Unified SASE,Cloud-Based-Operational-Service-Generic,y,cloud security; application security; technology; cloud based operational service
+Cloud CSPs,Unified SASE,Cloud-CSPs,y,services; service providers; csp; network elements; database
+Cloud Consulting,Unified SASE,Cloud-Consulting,y,cloud security; application security
+Cloud Fabric Ecosystem,Unified SASE,Cloud-Fabric-Ecosystem,y,cloud security; application security; solutions; deployment scenarios
+"Cloud Network Security, Generic",Unified SASE,Cloud-Network-Security-Generic,y,cloud security; application security; technology; cloud network security
+"Cloud Platform Security, Generic",Unified SASE,Cloud-Platform-Security-Generic,y,cloud security; application security; technology; cloud platform security
+"Cloud Security, Generic",Unified SASE,Cloud-Security-Generic,y,cloud security; application security; technology
+Cloud Workload,Unified SASE,Cloud-Workload,y,cloud security; application security; technology
+Cloud on-ramp,Unified SASE,Cloud-on-ramp,y,secure networking; sdn; external; products
+"Cloud, Generic",Unified SASE,Cloud-Generic,y,cloud security; application security; technology; cloud
+Collaboration Security,Unified SASE,Collaboration-Security,y,cloud security; app security; program; collaboration; security; people
+Communication Security,Unified SASE,Communication-Security,y,cloud security; application security; technology
+Compliance,Unified SASE,Compliance,y,cloud security; application security; technology; gavel
+Content Inspection,Unified SASE,Content-Inspection,y,cloud security; application security; technology; code
+Critical Asset,Unified SASE,Critical-Asset,y,cloud security; application security; technology; datacenter
+Data Leak Prevention,Unified SASE,Data-Leak-Prevention,y,cloud security; application security; technology; file folder
+Dynamic Application Security Testing,Unified SASE,Dynamic-Application-Security-Testing,y,cloud security; application security; solutions; deployment scenarios; window
+FAZ Cloud,Unified SASE,FAZ-Cloud,y,security operations; security fabric; ai; ai-ops; ai-driven; noc; products; fortianalyzer cloud
+FEC,Unified SASE,FEC,y,secure networking; sdn; external; products
+FMG Cloud,Unified SASE,FMG-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; fortimanager cloud; hybrid mesh firewall; centralized management
+FNDN,Unified SASE,FNDN,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products
+FortiADC,Unified SASE,FortiADC,y,cloud security; application security; products; cloud
+FortiADC WAF,Unified SASE,FortiADC-WAF,y,cloud security; application security; products; cloud
+FortiAppSec,Unified SASE,FortiAppSec,y,cloud security; application security; solutions; deployment scenarios; unified; unified cloud platform; platform
+FortiBranchSASE,Unified SASE,FortiBranchSASE,y,sase; fabric; products; fortibranch; wifi
+FortiBranchSASE Ethernet,Unified SASE,FortiBranchSASE-Ethernet,y,sase; fabric; products; fortibranch; ethernet
+FortiBranchSASE Wi-Fi,Unified SASE,FortiBranchSASE-Wi-Fi,y,sase; fabric; products; fortibranch; wifi
+FortiCASB,Unified SASE,FortiCASB,y,sase; application security; cloud security; products; cloud
+FortiCASB Cloud,Unified SASE,FortiCASB-Cloud,y,services; cloud services; cloud products
+FortiCache,Unified SASE,FortiCache,y,cloud security; application security; products; cloud
+FortiClient Cloud,Unified SASE,FortiClient-Cloud,y,sase; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiClient-Antivirus,Unified SASE,FortiClient-Antivirus,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Application Firewall,Unified SASE,FortiClient-Application-Firewall,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-CASB,Unified SASE,FortiClient-CASB,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-DEM,Unified SASE,FortiClient-DEM,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-DLP,Unified SASE,FortiClient-DLP,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EDR,Unified SASE,FortiClient-EDR,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EDR Connector,Unified SASE,FortiClient-EDR-Connector,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EPP,Unified SASE,FortiClient-EPP,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-NAC,Unified SASE,FortiClient-NAC,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-PAM,Unified SASE,FortiClient-PAM,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-SASE,Unified SASE,FortiClient-SASE,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-SSO Mobility,Unified SASE,FortiClient-SSO-Mobility,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Sandbox,Unified SASE,FortiClient-Sandbox,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-VPN,Unified SASE,FortiClient-VPN,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Vulnerability Scan,Unified SASE,FortiClient-Vulnerability-Scan,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints; forticlient-vulnerability
+FortiClient-Web Filtering,Unified SASE,FortiClient-Web-Filtering,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-XDR,Unified SASE,FortiClient-XDR,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-ZTNA,Unified SASE,FortiClient-ZTNA,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiCloud,Unified SASE,FortiCloud,y,cloud security; application security; products; cloud
+FortiCloud Asset Management,Unified SASE,FortiCloud-Asset-Management,y,cloud security; application security; technology
+FortiCloud Premium,Unified SASE,FortiCloud-Premium,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiConnect,Unified SASE,FortiConnect,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products
+FortiDDoS,Unified SASE,FortiDDoS,y,cloud security; application security; products; cloud
+FortiDeploy,Unified SASE,FortiDeploy,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; secure connectivity
+FortiDevSec,Unified SASE,FortiDevSec,y,cloud security; application security; products; cloud
+FortiDrive (SASE),Unified SASE,FortiDrive-SASE,y,sdn; external; secure networking; fortidrive
+FortiEndpoint,Unified SASE,FortiEndpoint,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified forticlient
+FortiFlex (formerly Flex VM),Unified SASE,FortiFlex,y,cloud security; application security; products; cloud; fortiflex; flex vm
+FortiGSLB,Unified SASE,FortiGSLB,y,cloud security; application security; products; cloud
+FortiGSLB Cloud,Unified SASE,FortiGSLB-Cloud,y,services; cloud services; cloud products
+FortiGate Cloud-Native Firewall,Unified SASE,FortiGate-Cloud-Native-Firewall,y,cloud security; application security; solutions; deployment scenarios; hybrid mesh firewall
+"FortiGate Cloud-Native Firewall, Console",Unified SASE,FortiGate-Cloud-Native-Firewall-Console,y,cloud security; application security; solutions; deployment scenarios; fortigate cloud native firewall; console; hybrid mesh firewall
+"FortiGate Cloud-Native Firewall, Service",Unified SASE,FortiGate-Cloud-Native-Firewall-Service,y,cloud security; application security; solutions; deployment scenarios; fortigate cloud-native firewall; service; hybrid mesh firewall
+FortiGate VM,Unified SASE,FortiGate-VM,y,cloud security; application security; products; cloud
+FortiGate VMX Service Manager,Unified SASE,FortiGate-VMX-Service-Manager,y,cloud security; application security; products; cloud
+FortiMail,Unified SASE,FortiMail,y,cloud security; application security; products; cloud; envelope
+FortiMail Cloud,Unified SASE,FortiMail-Cloud,y,services; cloud services; cloud products
+FortiMail Cloud SaaS,Unified SASE,FortiMail-Cloud-SaaS,y,cloud security; app security; program; fortimail; cloud; saas
+FortiMail Workplace Security,Unified SASE,FortiMail-Workplace-%20Security,y,cloud security; app security; program; fortimail; workplace; security
+FortiManager Cloud,Unified SASE,FortiManager-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; hybrid mesh firewall; centralized management
+FortiManager-SASE,Unified SASE,FortiManager-SASE,y,sase; ot-aware security fabric; cloud services; cloud management; fortimanager sase
+FortiMarketplace,Unified SASE,FortiMarketplace,y,cloud security; app security; program; marketplace; online; cart
+FortiMonitor,Unified SASE,FortiMonitor,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; products
+FortiPAM Cloud,Unified SASE,FortiPAM-Cloud,y,services; cloud services; cloud products
+FortiPen Test,Unified SASE,FortiPen-Test,y,security operations; application security; cloud security; products; cloud
+FortiPenTest Cloud,Unified SASE,FortiPenTest-Cloud,y,services; cloud services; cloud products
+FortiPhish,Unified SASE,FortiPhish,y,security operations; application security; cloud security; products; cloud
+FortiPortal,Unified SASE,FortiPortal,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products
+FortiSASE,Unified SASE,FortiSASE,y,sase; sdn; external; secure networking; products
+FortiSASE Cloud,Unified SASE,FortiSASE%20Cloud,y,sase; sdn; external; secure networking; products; fortisase
+FortiSASE Network,Unified SASE,FortiSASE-Network,y,sase; sdn; external; secure networking; products; fortisase-network
+FortiSASE Thin Edge,Unified SASE,FortiSASE-Thin-Edge,y,sase; sdn; external; secure networking; products; fortisase-thin-edge; microbranch
+FortiSASE-SIA Cloud,Unified SASE,FortiSASE-SIA-Cloud,y,services; cloud services; cloud products; sase
+FortiTrust,Unified SASE,FortiTrust,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+FortiWeb,Unified SASE,FortiWeb,y,cloud security; application security; products; cloud
+FortiWeb Cloud,Unified SASE,FortiWeb-Cloud,y,services; cloud services; cloud products
+Fortinet Managed Rules,Unified SASE,Fortinet-Managed-Rules,y,cloud security; application security; solutions; deployment scenarios; bricks
+GenerativeAI,Unified SASE,GenerativeAI,y,secure networking; sdn; external; products
+IAM,Unified SASE,IAM,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; app; password; lock
+IPsec VPN,Unified SASE,IPsec-VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+IaC Security,Unified SASE,IaC-Security,y,
+Identity Access,Unified SASE,Identity-Access,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Insider Threat,Unified SASE,Insider-Threat,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; people
+KSPM,Unified SASE,KSPM,y,
+Keycard,Unified SASE,Keycard,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+LDAP AD Server,Unified SASE,LDAP-AD-Server,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Managed IPS,Unified SASE,Managed-IPS,y,cloud security; application security; solutions; deployment scenarios; managed ips.svg; bricks
+Managed Incident,Unified SASE,Managed-Incident,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat
+Multi-Cloud Policy,Unified SASE,Multi-Cloud-Policy,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services; chart
+On-Prem,Unified SASE,On-Prem,y,cloud security; application security; solutions; deployment scenarios; on premesis; on prem
+Orchestration,Unified SASE,Orchestration,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+Overlay as a service,Unified SASE,Overlay-as-a-service,y,secure networking; sdn; external; products
+Point of Click,Unified SASE,Point-of-Click,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat
+Quishing,Unified SASE,Quishing,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; qr; mobile
+SD-WAN,Unified SASE,SD-WAN,y,secure networking; sdn; external; generic technology; hybrid mesh firewall
+SD-WAN Monitoring,Unified SASE,SD-WAN-Monitoring,y,secure connectivity; services; operations; operational services
+SD-WAN Orchestrator,Unified SASE,SD-WAN-Orchestrator,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; products
+SD-WAN Orchestrator Service,Unified SASE,SD-WAN-Orchestrator-Service,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; sd-wan orchestrator
+SPA,Unified SASE,SPA,y,secure networking; sdn; external; products
+SSL Certificate,Unified SASE,SSL-Certificate,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+SSL VPN,Unified SASE,SSL-VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+SSLVPN Tunnel,Unified SASE,SSLVPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Safe Browser,Unified SASE,Safe-Browser,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; web
+Secure Email,Unified SASE,Secure-Email,y,security operations; application security; cloud security; technology
+Secure SD-WAN,Unified SASE,Secure-SD-WAN,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall; sd-branch-firewall; secure connectivity
+Secure Web Gateway,Unified SASE,Secure-Web-Gateway,y,secure networking; solutions; deployment scenarios; firewall; secure-sd-wan; fortimanager; noc; sase; hybrid mesh firewall
+Secure local internet breakout,Unified SASE,Secure-local-internet-breakout,y,secure networking; sdn; external; products
+Serverless,Unified SASE,Serverless,y,cloud security; application security; technology; function
+Single Pane,Unified SASE,Single-Pane,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services; graph
+Social Engineering,Unified SASE,Social-Engineering,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; people
+Software Composition Analysis,Unified SASE,Software-Composition-Analysis,y,cloud security; application security; solutions; deployment scenarios; window
+Spam,Unified SASE,Spam,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; email; threat
+Static Application Security Testing,Unified SASE,Static-Application-Security-Testing,y,cloud security; application security; solutions; deployment scenarios; window
+Steering Policies,Unified SASE,Steering-Policies,y,secure networking; sdn; external; products
+Underlay monitoring performance,Unified SASE,Underlay-monitoring-performance,y,secure networking; sdn; external; products
+VPN,Unified SASE,VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+VPN Tunnel,Unified SASE,VPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+WAN remediation,Unified SASE,WAN-remediation,y,secure networking; sdn; external; products
+Web Application Firewall,Unified SASE,Web-Application-Firewall,y,cloud security; application security; technology; hybrid mesh firewall
+ZTP,Unified SASE,ZTP,y,secure networking; sdn; external; products
+Zero Trust Access,Unified SASE,ZTA,y,secure networking; sdn; external; generic technology; zta; nac; ot-aware security fabric
+cloud-health-check,Unified SASE,cloud-health-check,y,services; technology; network; generic; tools; cloud health check
+cloud-security-posture-assessment,Unified SASE,cloud-security-posture-assessment,y,services; technology; network; generic; tools; cloud health assessment
+packet duplication,Unified SASE,packet-duplication,y,secure networking; sdn; external; products

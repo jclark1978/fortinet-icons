@@ -1,0 +1,11 @@
+{
+  "_about": "Manual corrections for index/products.json. Key = product name as it appears in icon names (e.g. FortiGate). 'primary' = exact icon Name to use as the default. 'note' = optional hint copied into products.json.",
+  "FortiGate": {
+    "primary": "FortiGate",
+    "note": "Use 'FortiGate Family, <size>' for specific appliance form factors, 'FortiGate VM' for virtual, 'FortiGate Cloud' for the cloud management service."
+  },
+  "FortiOS": {
+    "primary": "FortiOS 8.0",
+    "note": "Version-badge icons. Pick the version that matches the content; default is the newest."
+  }
+}

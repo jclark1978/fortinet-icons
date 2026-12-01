@@ -1,0 +1,151 @@
+name,category,file,has_white,keywords
+2FA,Unified SASE,2FA,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+API,Unified SASE,API,y,services; technology; network; generic; tools
+API Security,Unified SASE,API-Security,y,services; technology; network; generic; tools
+Account Takeover,Unified SASE,Account-Takeover,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threats
+Application Enhancement,Unified SASE,Application-Enhancement,y,secure networking; sdn; external; products
+"Application Security, Generic",Unified SASE,Application-Security-Generic,y,cloud security; application security; technology; gear
+"Application, Generic",Unified SASE,Application-Generic,y,cloud security; application security; solutions; deployment scenarios; application; gear
+Azure vWAN,Unified SASE,Azure-vWAN,y,cloud security; application security; products; cloud
+Browser Extension Risks,Unified SASE,Browser-Extension-Risks,y,cloud security; app security; program; browser; extension; puzzle
+Browser Security,Unified SASE,Browser-Security,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; web
+CA Server,Unified SASE,CA-Server,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+CASB Firewall,Unified SASE,CASB-Firewall,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall; ssl-vpn-firewall; sase
+CTAP,Unified SASE,CTAP,y,cloud security; application security; technology; clipboard
+Cloud,Unified SASE,Cloud%20Platform,y,cloud security; forticloud; cloud platform; gui
+"Cloud Application Security, Generic",Unified SASE,Cloud-Application-Security-Generic,y,cloud security; application security; technology; cloud application security; gear
+"Cloud Based Operational Service, Generic",Unified SASE,Cloud-Based-Operational-Service-Generic,y,cloud security; application security; technology; cloud based operational service
+Cloud CSPs,Unified SASE,Cloud-CSPs,y,services; service providers; csp; network elements; database
+Cloud Consulting,Unified SASE,Cloud-Consulting,y,cloud security; application security
+Cloud Fabric Ecosystem,Unified SASE,Cloud-Fabric-Ecosystem,y,cloud security; application security; solutions; deployment scenarios
+"Cloud Network Security, Generic",Unified SASE,Cloud-Network-Security-Generic,y,cloud security; application security; technology; cloud network security
+"Cloud Platform Security, Generic",Unified SASE,Cloud-Platform-Security-Generic,y,cloud security; application security; technology; cloud platform security
+"Cloud Security, Generic",Unified SASE,Cloud-Security-Generic,y,cloud security; application security; technology
+Cloud Workload,Unified SASE,Cloud-Workload,y,cloud security; application security; technology
+Cloud on-ramp,Unified SASE,Cloud-on-ramp,y,secure networking; sdn; external; products
+"Cloud, Generic",Unified SASE,Cloud-Generic,y,cloud security; application security; technology; cloud
+Collaboration Security,Unified SASE,Collaboration-Security,y,cloud security; app security; program; collaboration; security; people
+Communication Security,Unified SASE,Communication-Security,y,cloud security; application security; technology
+Compliance,Unified SASE,Compliance,y,cloud security; application security; technology; gavel
+Content Inspection,Unified SASE,Content-Inspection,y,cloud security; application security; technology; code
+Critical Asset,Unified SASE,Critical-Asset,y,cloud security; application security; technology; datacenter
+Data Leak Prevention,Unified SASE,Data-Leak-Prevention,y,cloud security; application security; technology; file folder
+Dynamic Application Security Testing,Unified SASE,Dynamic-Application-Security-Testing,y,cloud security; application security; solutions; deployment scenarios; window
+FAZ Cloud,Unified SASE,FAZ-Cloud,y,security operations; security fabric; ai; ai-ops; ai-driven; noc; products; fortianalyzer cloud
+FEC,Unified SASE,FEC,y,secure networking; sdn; external; products
+FMG Cloud,Unified SASE,FMG-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; fortimanager cloud; hybrid mesh firewall; centralized management
+FNDN,Unified SASE,FNDN,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products
+FortiADC,Unified SASE,FortiADC,y,cloud security; application security; products; cloud
+FortiADC WAF,Unified SASE,FortiADC-WAF,y,cloud security; application security; products; cloud
+FortiAppSec,Unified SASE,FortiAppSec,y,cloud security; application security; solutions; deployment scenarios; unified; unified cloud platform; platform
+FortiBranchSASE,Unified SASE,FortiBranchSASE,y,sase; fabric; products; fortibranch; wifi
+FortiBranchSASE Ethernet,Unified SASE,FortiBranchSASE-Ethernet,y,sase; fabric; products; fortibranch; ethernet
+FortiBranchSASE Wi-Fi,Unified SASE,FortiBranchSASE-Wi-Fi,y,sase; fabric; products; fortibranch; wifi
+FortiCASB,Unified SASE,FortiCASB,y,sase; application security; cloud security; products; cloud
+FortiCASB Cloud,Unified SASE,FortiCASB-Cloud,y,services; cloud services; cloud products
+FortiCache,Unified SASE,FortiCache,y,cloud security; application security; products; cloud
+FortiClient Cloud,Unified SASE,FortiClient-Cloud,y,sase; ot-aware security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiClient-Antivirus,Unified SASE,FortiClient-Antivirus,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Application Firewall,Unified SASE,FortiClient-Application-Firewall,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-CASB,Unified SASE,FortiClient-CASB,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-DEM,Unified SASE,FortiClient-DEM,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-DLP,Unified SASE,FortiClient-DLP,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EDR,Unified SASE,FortiClient-EDR,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EDR Connector,Unified SASE,FortiClient-EDR-Connector,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-EPP,Unified SASE,FortiClient-EPP,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-NAC,Unified SASE,FortiClient-NAC,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-PAM,Unified SASE,FortiClient-PAM,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-SASE,Unified SASE,FortiClient-SASE,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-SSO Mobility,Unified SASE,FortiClient-SSO-Mobility,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Sandbox,Unified SASE,FortiClient-Sandbox,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-VPN,Unified SASE,FortiClient-VPN,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-Vulnerability Scan,Unified SASE,FortiClient-Vulnerability-Scan,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints; forticlient-vulnerability
+FortiClient-Web Filtering,Unified SASE,FortiClient-Web-Filtering,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-XDR,Unified SASE,FortiClient-XDR,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiClient-ZTNA,Unified SASE,FortiClient-ZTNA,y,sase; ot-aware security fabric; cloud services; cloud management; forticlient unified agent; fortiendpoints
+FortiCloud,Unified SASE,FortiCloud,y,cloud security; application security; products; cloud
+FortiCloud Asset Management,Unified SASE,FortiCloud-Asset-Management,y,cloud security; application security; technology
+FortiCloud Premium,Unified SASE,FortiCloud-Premium,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management
+FortiConnect,Unified SASE,FortiConnect,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products
+FortiDDoS,Unified SASE,FortiDDoS,y,cloud security; application security; products; cloud
+FortiDeploy,Unified SASE,FortiDeploy,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; secure connectivity
+FortiDevSec,Unified SASE,FortiDevSec,y,cloud security; application security; products; cloud
+FortiDrive (SASE),Unified SASE,FortiDrive-SASE,y,sdn; external; secure networking; fortidrive
+FortiEndpoint,Unified SASE,FortiEndpoint,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; products; unified forticlient
+FortiFlex (formerly Flex VM),Unified SASE,FortiFlex,y,cloud security; application security; products; cloud; fortiflex; flex vm
+FortiGSLB,Unified SASE,FortiGSLB,y,cloud security; application security; products; cloud
+FortiGSLB Cloud,Unified SASE,FortiGSLB-Cloud,y,services; cloud services; cloud products
+FortiGate Cloud-Native Firewall,Unified SASE,FortiGate-Cloud-Native-Firewall,y,cloud security; application security; solutions; deployment scenarios; hybrid mesh firewall
+"FortiGate Cloud-Native Firewall, Console",Unified SASE,FortiGate-Cloud-Native-Firewall-Console,y,cloud security; application security; solutions; deployment scenarios; fortigate cloud native firewall; console; hybrid mesh firewall
+"FortiGate Cloud-Native Firewall, Service",Unified SASE,FortiGate-Cloud-Native-Firewall-Service,y,cloud security; application security; solutions; deployment scenarios; fortigate cloud-native firewall; service; hybrid mesh firewall
+FortiGate VM,Unified SASE,FortiGate-VM,y,cloud security; application security; products; cloud
+FortiGate VMX Service Manager,Unified SASE,FortiGate-VMX-Service-Manager,y,cloud security; application security; products; cloud
+FortiMail,Unified SASE,FortiMail,y,cloud security; application security; products; cloud; envelope
+FortiMail Cloud,Unified SASE,FortiMail-Cloud,y,services; cloud services; cloud products
+FortiMail Cloud SaaS,Unified SASE,FortiMail-Cloud-SaaS,y,cloud security; app security; program; fortimail; cloud; saas
+FortiMail Workplace Security,Unified SASE,FortiMail-Workplace-%20Security,y,cloud security; app security; program; fortimail; workplace; security
+FortiManager Cloud,Unified SASE,FortiManager-Cloud,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; hybrid mesh firewall; centralized management
+FortiManager-SASE,Unified SASE,FortiManager-SASE,y,sase; ot-aware security fabric; cloud services; cloud management; fortimanager sase
+FortiMarketplace,Unified SASE,FortiMarketplace,y,cloud security; app security; program; marketplace; online; cart
+FortiMonitor,Unified SASE,FortiMonitor,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; products
+FortiPAM Cloud,Unified SASE,FortiPAM-Cloud,y,services; cloud services; cloud products
+FortiPen Test,Unified SASE,FortiPen-Test,y,security operations; application security; cloud security; products; cloud
+FortiPenTest Cloud,Unified SASE,FortiPenTest-Cloud,y,services; cloud services; cloud products
+FortiPhish,Unified SASE,FortiPhish,y,security operations; application security; cloud security; products; cloud
+FortiPortal,Unified SASE,FortiPortal,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products
+FortiSASE,Unified SASE,FortiSASE,y,sase; sdn; external; secure networking; products
+FortiSASE Cloud,Unified SASE,FortiSASE%20Cloud,y,sase; sdn; external; secure networking; products; fortisase
+FortiSASE Network,Unified SASE,FortiSASE-Network,y,sase; sdn; external; secure networking; products; fortisase-network
+FortiSASE Thin Edge,Unified SASE,FortiSASE-Thin-Edge,y,sase; sdn; external; secure networking; products; fortisase-thin-edge; microbranch
+FortiSASE-SIA Cloud,Unified SASE,FortiSASE-SIA-Cloud,y,services; cloud services; cloud products; sase
+FortiTrust,Unified SASE,FortiTrust,y,fortiguard; fortiguard services; fortiguard labs; threat intelligence; core elements
+FortiWeb,Unified SASE,FortiWeb,y,cloud security; application security; products; cloud
+FortiWeb Cloud,Unified SASE,FortiWeb-Cloud,y,services; cloud services; cloud products
+Fortinet Managed Rules,Unified SASE,Fortinet-Managed-Rules,y,cloud security; application security; solutions; deployment scenarios; bricks
+GenerativeAI,Unified SASE,GenerativeAI,y,secure networking; sdn; external; products
+IAM,Unified SASE,IAM,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; forticloud; cloud services; cloud management; app; password; lock
+IPsec VPN,Unified SASE,IPsec-VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+IaC Security,Unified SASE,IaC-Security,y,
+Identity Access,Unified SASE,Identity-Access,y,sase; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Insider Threat,Unified SASE,Insider-Threat,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; people
+KSPM,Unified SASE,KSPM,y,
+Keycard,Unified SASE,Keycard,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+LDAP AD Server,Unified SASE,LDAP-AD-Server,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Managed IPS,Unified SASE,Managed-IPS,y,cloud security; application security; solutions; deployment scenarios; managed ips.svg; bricks
+Managed Incident,Unified SASE,Managed-Incident,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat
+Multi-Cloud Policy,Unified SASE,Multi-Cloud-Policy,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services; chart
+On-Prem,Unified SASE,On-Prem,y,cloud security; application security; solutions; deployment scenarios; on premesis; on prem
+Orchestration,Unified SASE,Orchestration,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services
+Overlay as a service,Unified SASE,Overlay-as-a-service,y,secure networking; sdn; external; products
+Point of Click,Unified SASE,Point-of-Click,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat
+Quishing,Unified SASE,Quishing,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; qr; mobile
+SD-WAN,Unified SASE,SD-WAN,y,secure networking; sdn; external; generic technology; hybrid mesh firewall
+SD-WAN Monitoring,Unified SASE,SD-WAN-Monitoring,y,secure connectivity; services; operations; operational services
+SD-WAN Orchestrator,Unified SASE,SD-WAN-Orchestrator,y,network operations; ot-aware security fabric; ai; ai-ops; ai-driven; noc; products
+SD-WAN Orchestrator Service,Unified SASE,SD-WAN-Orchestrator-Service,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; products; sd-wan orchestrator
+SPA,Unified SASE,SPA,y,secure networking; sdn; external; products
+SSL Certificate,Unified SASE,SSL-Certificate,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+SSL VPN,Unified SASE,SSL-VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+SSLVPN Tunnel,Unified SASE,SSLVPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+Safe Browser,Unified SASE,Safe-Browser,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; web
+Secure Email,Unified SASE,Secure-Email,y,security operations; application security; cloud security; technology
+Secure SD-WAN,Unified SASE,Secure-SD-WAN,y,hybrid mesh firewall; secure networking; solutions; deployment scenarios; firewall; sd-branch-firewall; secure connectivity
+Secure Web Gateway,Unified SASE,Secure-Web-Gateway,y,secure networking; solutions; deployment scenarios; firewall; secure-sd-wan; fortimanager; noc; sase; hybrid mesh firewall
+Secure local internet breakout,Unified SASE,Secure-local-internet-breakout,y,secure networking; sdn; external; products
+Serverless,Unified SASE,Serverless,y,cloud security; application security; technology; function
+Single Pane,Unified SASE,Single-Pane,y,network operations; security fabric; ai; ai-ops; ai-driven; noc; operational services; services; graph
+Social Engineering,Unified SASE,Social-Engineering,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; threat; people
+Software Composition Analysis,Unified SASE,Software-Composition-Analysis,y,cloud security; application security; solutions; deployment scenarios; window
+Spam,Unified SASE,Spam,y,security operations; ai-powered secops; ai; ai-ops; ai-driven; soc; internet; email; threat
+Static Application Security Testing,Unified SASE,Static-Application-Security-Testing,y,cloud security; application security; solutions; deployment scenarios; window
+Steering Policies,Unified SASE,Steering-Policies,y,secure networking; sdn; external; products
+Underlay monitoring performance,Unified SASE,Underlay-monitoring-performance,y,secure networking; sdn; external; products
+VPN,Unified SASE,VPN,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+VPN Tunnel,Unified SASE,VPN-Tunnel,y,devices and verticals; ztna; zta; zero-trust acccess; zero trust access; zero-trust; generic; technology
+WAN remediation,Unified SASE,WAN-remediation,y,secure networking; sdn; external; products
+Web Application Firewall,Unified SASE,Web-Application-Firewall,y,cloud security; application security; technology; hybrid mesh firewall
+ZTP,Unified SASE,ZTP,y,secure networking; sdn; external; products
+Zero Trust Access,Unified SASE,ZTA,y,secure networking; sdn; external; generic technology; zta; nac; ot-aware security fabric
+cloud-health-check,Unified SASE,cloud-health-check,y,services; technology; network; generic; tools; cloud health check
+cloud-security-posture-assessment,Unified SASE,cloud-security-posture-assessment,y,services; technology; network; generic; tools; cloud health assessment
+packet duplication,Unified SASE,packet-duplication,y,secure networking; sdn; external; products

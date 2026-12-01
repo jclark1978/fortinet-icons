@@ -1,0 +1,62 @@
+name,category,file,has_white,keywords
+5G,Form Factors,5G,y,core; chip; sdn
+ASIC,Form Factors,ASIC,y,core; chip; sdn
+Advanced PLC,Form Factors,Advanced-PLC,n,product; operational technology; ot
+CPU,Form Factors,CPU,y,core; chip; sdn
+"CPU Chip, Generic",Form Factors,CPU-Chip,y,product; chip; cpu; compute; square
+Carrier Class,Form Factors,Carrier-Class,y,product; carrier; antenna; signal; tower
+Cloud,Form Factors,Cloud,y,product
+"Data Center, generic",Form Factors,Data-Center,y,product; chip; data center; data stack
+"FortiAP, Indoor",Form Factors,Indoor-FAP,n,hardware; access point; sdn; external; secure connectivity; product; indoor-fap
+"FortiAP, Indoor Antenna",Form Factors,Indoor-FAP-Antenna,n,hardware; access point; sdn; external; secure connectivity; product; indoor-fap-antenna
+"FortiAP, Outdoor",Form Factors,Outdoor-FAP,n,hardware; remote; access point; sdn; external; secure connectivity; product; outdoor-fap; ot-aware security fabric
+"FortiAP, Remote",Form Factors,Remote-FAP,n,hardware; rugged; access point; sdn; external; secure connectivity; product; remote-fap; wfh
+"FortiAP, Rugged Outdoor",Form Factors,Rugged-Outdoor-FAP,n,hardware; rugged; access point; sdn; external; secure connectivity; product; rugged-outdoor-fap; ot-aware security fabric
+FortiExtender-Appliance,Form Factors,FortiExtender-Appliance,y,hardware; extender; appliance; antenna box; sdn; external; secure networking; products; fortiextender appliance
+FortiExtender-Vehicle,Form Factors,FortiExtender-Vehicle,n,hardware; extender; appliance; antenna box; sdn; external; secure networking; product; fortiextender; vehicle
+"FortiGate Family, 1u",Form Factors,1u,n,hardware; sdn; external; secure networking; product; 1u
+"FortiGate Family, 2u",Form Factors,2u,n,hardware; sdn; external; secure networking; product; 2u
+"FortiGate Family, 3u",Form Factors,3u,n,hardware; sdn; external; secure networking; product; 3u
+"FortiGate Family, 5u",Form Factors,5u,n,hardware; sdn; external; secure networking; product; 5u
+"FortiGate Family, 6u",Form Factors,6u,n,hardware; sdn; external; secure networking; product; 6u
+"FortiGate Family, 8u",Form Factors,8u,n,hardware; sdn; external; secure networking; product; 8u
+"FortiGate Family, Desktop",Form Factors,FortiGate-Desktop,n,hardware; sdn; external; secure networking; product; fortigate-desktop; router
+FortiOS 5.4,Form Factors,FOS-5.4,y,core; chip; sdn; external; fos-5.4; operating system
+FortiOS 5.6,Form Factors,FOS-5.6,y,core; chip; sdn; external; fos-5.6; operating system
+FortiOS 6.0,Form Factors,FOS-6.0,y,core; chip; sdn; external; fos-6.0; operating system
+FortiOS 6.2,Form Factors,FOS-6.2,y,core; chip; sdn; external; fos-6.2; operating system
+FortiOS 6.4,Form Factors,FOS-6.4,y,core; chip; sdn; external; fos-6.4; operating system
+FortiOS 7.0,Form Factors,FOS-7.0,y,core; chip; sdn; external; fos-7.0; operating system
+FortiOS 7.2,Form Factors,FOS-7.2,y,core; chip; sdn; external; fos-7.2; operating system
+FortiOS 7.4,Form Factors,FOS-7.4,y,core; chip; sdn; external; fos-7.4; operating system
+FortiOS 7.6,Form Factors,FOS-7.6,y,core; chip; sdn; fos-7.6; operating system
+FortiOS 8.0,Form Factors,FOS-8.0,y,core; chip; sdn; fos-8.0; operating system
+"FortiOS, Generic",Form Factors,FortiOS,y,core; chip; sdn; external; fortios; operating system
+FortiRugged Extender,Form Factors,FortiRugged-Extender,y,hardware; extender; appliance; antenna box; sdn; external; secure connectivity; product; ot-aware security fabric; rugged
+HMI,Form Factors,HMI,n,product; operational technology; ot
+"NGFW, Ruggedized",Form Factors,NGFW-R,y,product; rugged; firewall
+"Product, Appliance",Form Factors,Appliance,n,hardware; sdn; external; secure networking; product; appliance
+"Product, Cloud",Form Factors,Cloud-P,n,software; sdn; external; secure networking; product; cloud-p; cloud
+"Product, Container",Form Factors,Container,n,hardware; sdn; external; secure networking; product; container; crate
+"Product, Hosted",Form Factors,Hosted,n,software; sdn; external; secure networking; product; hosted
+"Product, Software",Form Factors,Software,n,product; software
+"Product, VM",Form Factors,VM,n,product; software; form factor; virtual machine; vm
+SP2,Form Factors,SP2,y,core; chip; sdn; soc2
+SP3,Form Factors,SP3,y,core; chip; sdn; soc3
+SP4,Form Factors,SP4,y,core; chip; sdn; soc4
+SP5,Form Factors,SP5,y,core; chip; sdn; soc4
+"SPU, CP10",Form Factors,CP10,y,core; chip; sdn; cp10
+"SPU, CP8",Form Factors,CP8,y,core; chip; sdn; cp8
+"SPU, CP9",Form Factors,CP9,y,core; chip; sdn; cp9
+"SPU, DP",Form Factors,DP,y,core; chip; sdn; dp
+"SPU, DP2",Form Factors,DP2,y,core; chip; sdn; dp2
+"SPU, DP3",Form Factors,DP3,y,core; chip; sdn; dp3
+"SPU, DPx",Form Factors,DPx,y,core; chip; sdn; dpx
+"SPU, NP6",Form Factors,NP6,y,core; chip; sdn; np6
+"SPU, NP7",Form Factors,NP7,y,core; chip; sdn; np7
+"SPU, TP2",Form Factors,TP2,y,core; chip; sdn; tp2
+Safety PLC,Form Factors,Safety-PLC,n,product; operational technology; ot
+"Switch, Ruggedized",Form Factors,Switch-R,y,product; rugged; switch; box
+XP1,Form Factors,XP1,y,core; chip; sdn
+cFOS,Form Factors,cFOS,y,core; chip; sdn
+vSPU,Form Factors,vSPU,y,core; chip; sdn

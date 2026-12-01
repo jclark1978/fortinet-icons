@@ -1,0 +1,723 @@
+{
+ "_about": "Forti* product name -> icon. Use 'primary' unless a variant matches the context better (cloud, VM, appliance size, etc.). Variants map name -> file. URLs: https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/<file>.svg, https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/<file>.png; white version: add -white before the extension (only when has_white is true). Edit index/product-overrides.json to change a primary.",
+ "products": {
+  "FortiADC": {
+   "primary": "FortiADC",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiADC.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiADC.png",
+   "has_white": true,
+   "variants": {
+    "FortiADC WAF": "FortiADC-WAF"
+   }
+  },
+  "FortiAI": {
+   "primary": "FortiAI",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAI.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAI.png",
+   "has_white": true,
+   "variants": {
+    "FortiAI Protect": "FortiAI-Protect",
+    "FortiAI Secure AI": "FortiAI-Secure-AI",
+    "FortiAI-Assist": "FortiAI-Assist"
+   }
+  },
+  "FortiAIGate": {
+   "primary": "FortiAIGate",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAIGate.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAIGate.png",
+   "has_white": true
+  },
+  "FortiAIOps": {
+   "primary": "FortiAIOps",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAIOps.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAIOps.png",
+   "has_white": true
+  },
+  "FortiAnalyzer": {
+   "primary": "FortiAnalyzer",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAnalyzer.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAnalyzer.png",
+   "has_white": true,
+   "variants": {
+    "FortiAnalyzer Big Data": "FortiAnalyzer-Big-Data",
+    "FortiAnalyzer Cloud": "FortiAnalyzer-Cloud",
+    "FortiAnalyzer Collector": "FortiAnalyzer-Collector",
+    "FortiAnalyzer Member": "FortiAnalyzer-Member",
+    "FortiAnalyzer Supervisor": "FortiAnalyzer-Supervisor"
+   }
+  },
+  "FortiAP": {
+   "primary": "FortiAP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAP.png",
+   "has_white": true,
+   "variants": {
+    "FortiAP, Indoor": "Indoor-FAP",
+    "FortiAP, Indoor Antenna": "Indoor-FAP-Antenna",
+    "FortiAP, Outdoor": "Outdoor-FAP",
+    "FortiAP, Remote": "Remote-FAP",
+    "FortiAP, Rugged Outdoor": "Rugged-Outdoor-FAP"
+   }
+  },
+  "FortiAppSec": {
+   "primary": "FortiAppSec",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAppSec.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAppSec.png",
+   "has_white": true
+  },
+  "FortiAuthenticator": {
+   "primary": "FortiAuthenticator",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiAuthenticator.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiAuthenticator.png",
+   "has_white": true,
+   "variants": {
+    "FortiAuthenticator Cloud": "FortiAuthenticator-Cloud"
+   }
+  },
+  "FortiBranchSASE": {
+   "primary": "FortiBranchSASE",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiBranchSASE.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiBranchSASE.png",
+   "has_white": true,
+   "variants": {
+    "FortiBranchSASE Ethernet": "FortiBranchSASE-Ethernet",
+    "FortiBranchSASE Wi-Fi": "FortiBranchSASE-Wi-Fi"
+   }
+  },
+  "FortiCache": {
+   "primary": "FortiCache",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCache.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCache.png",
+   "has_white": true
+  },
+  "FortiCamera": {
+   "primary": "FortiCamera",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCamera.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCamera.png",
+   "has_white": true,
+   "variants": {
+    "FortiCamera Cloud": "FortiCamera-Cloud"
+   }
+  },
+  "FortiCare": {
+   "primary": "FortiCare",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCare.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCare.png",
+   "has_white": true
+  },
+  "FortiCarrier": {
+   "primary": "FortiCarrier",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCarrier.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCarrier.png",
+   "has_white": true
+  },
+  "FortiCART": {
+   "primary": "FortiCART",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCART.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCART.png",
+   "has_white": true
+  },
+  "FortiCASB": {
+   "primary": "FortiCASB",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCASB.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCASB.png",
+   "has_white": true,
+   "variants": {
+    "FortiCASB Cloud": "FortiCASB-Cloud"
+   }
+  },
+  "FortiCentral": {
+   "primary": "FortiCentral",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCentral.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCentral.png",
+   "has_white": true
+  },
+  "FortiClient": {
+   "primary": "FortiClient",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiClient.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiClient.png",
+   "has_white": true,
+   "variants": {
+    "FortiClient Cloud": "FortiClient-Cloud",
+    "FortiClient EMS": "FortiClient-EMS",
+    "FortiClient-Antivirus": "FortiClient-Antivirus",
+    "FortiClient-Application Firewall": "FortiClient-Application-Firewall",
+    "FortiClient-CASB": "FortiClient-CASB",
+    "FortiClient-DEM": "FortiClient-DEM",
+    "FortiClient-DLP": "FortiClient-DLP",
+    "FortiClient-EDR": "FortiClient-EDR",
+    "FortiClient-EDR Connector": "FortiClient-EDR-Connector",
+    "FortiClient-EPP": "FortiClient-EPP",
+    "FortiClient-NAC": "FortiClient-NAC",
+    "FortiClient-PAM": "FortiClient-PAM",
+    "FortiClient-SASE": "FortiClient-SASE",
+    "FortiClient-SSO Mobility": "FortiClient-SSO-Mobility",
+    "FortiClient-Sandbox": "FortiClient-Sandbox",
+    "FortiClient-VPN": "FortiClient-VPN",
+    "FortiClient-Vulnerability Scan": "FortiClient-Vulnerability-Scan",
+    "FortiClient-Web Filtering": "FortiClient-Web-Filtering",
+    "FortiClient-XDR": "FortiClient-XDR",
+    "FortiClient-ZTNA": "FortiClient-ZTNA"
+   }
+  },
+  "FortiCloud": {
+   "primary": "FortiCloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCloud.png",
+   "has_white": true,
+   "variants": {
+    "FortiCloud Asset Management": "FortiCloud-Asset-Management",
+    "FortiCloud Premium": "FortiCloud-Premium",
+    "platform-FortiCloud": "platform-FortiCloud"
+   }
+  },
+  "FortiCNAPP": {
+   "primary": "FortiCNAPP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCNAPP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCNAPP.png",
+   "has_white": true
+  },
+  "FortiCNP": {
+   "primary": "FortiCNP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCNP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCNP.png",
+   "has_white": true,
+   "variants": {
+    "FortiCNP Container Guardian": "FortiCNP-Container-Guardian"
+   }
+  },
+  "FortiConnect": {
+   "primary": "FortiConnect",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiConnect.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiConnect.png",
+   "has_white": true
+  },
+  "FortiConverter": {
+   "primary": "FortiConverter",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiConverter.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiConverter.png",
+   "has_white": true,
+   "variants": {
+    "FortiConverter Cloud": "FortiConverter-Cloud"
+   }
+  },
+  "FortiCWP": {
+   "primary": "FortiCWP Cloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiCWP-Cloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiCWP-Cloud.png",
+   "has_white": true
+  },
+  "FortiData": {
+   "primary": "FortiData",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiData-SecOps.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiData-SecOps.png",
+   "has_white": true,
+   "variants": {
+    "FortiData-Master_FortiCentral": "FortiData"
+   }
+  },
+  "FortiDDoS": {
+   "primary": "FortiDDoS",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDDoS.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDDoS.png",
+   "has_white": true,
+   "variants": {
+    "Domain Reputation Service for FortiDDoS": "Domain-Reputation-Service-for-FortiDDoS"
+   }
+  },
+  "FortiDeceptor": {
+   "primary": "FortiDeceptor",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDeceptor.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDeceptor.png",
+   "has_white": true
+  },
+  "FortiDeploy": {
+   "primary": "FortiDeploy",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDeploy.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDeploy.png",
+   "has_white": true
+  },
+  "FortiDevSec": {
+   "primary": "FortiDevSec",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDevSec.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDevSec.png",
+   "has_white": true,
+   "variants": {
+    "FortiDevSec Cloud": "FortiDevSec-Cloud"
+   }
+  },
+  "FortiDLP": {
+   "primary": "FortiDLP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDLP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDLP.png",
+   "has_white": true,
+   "variants": {
+    "FortiDLP Cloud": "FortiDLP-Cloud"
+   }
+  },
+  "FortiDrive": {
+   "primary": "FortiDrive (SASE)",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiDrive-SASE.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiDrive-SASE.png",
+   "has_white": true,
+   "variants": {
+    "FortiDrive (Secure Networking)": "FortiDrive-Secure-Networking"
+   }
+  },
+  "FortiEAP": {
+   "primary": "FortiEAP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiEAP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiEAP.png",
+   "has_white": true
+  },
+  "FortiEdge": {
+   "primary": "FortiEdge-Cloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiEdge-Cloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiEdge-Cloud.png",
+   "has_white": true
+  },
+  "FortiEDR": {
+   "primary": "FortiEDR",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiEDR.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiEDR.png",
+   "has_white": true
+  },
+  "FortiEndpoint": {
+   "primary": "FortiEndpoint",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiEndpoint.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiEndpoint.png",
+   "has_white": true
+  },
+  "FortiExtender": {
+   "primary": "FortiExtender",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiExtender.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiExtender.png",
+   "has_white": true,
+   "variants": {
+    "FortiExtender LAN": "FortiExtender-LAN",
+    "FortiExtender-Appliance": "FortiExtender-Appliance",
+    "FortiExtender-Vehicle": "FortiExtender-Vehicle"
+   }
+  },
+  "FortiFlex": {
+   "primary": "FortiFlex (formerly Flex VM)",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiFlex.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiFlex.png",
+   "has_white": true
+  },
+  "FortiFone": {
+   "primary": "FortiFone",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiFone.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiFone.png",
+   "has_white": true
+  },
+  "FortiGate": {
+   "primary": "FortiGate",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiGate.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiGate.png",
+   "has_white": true,
+   "variants": {
+    "FortiGate AI-powered Security Bundles": "FortiGate-AI-powered-Security-Bundles",
+    "FortiGate Cloud": "FortiGate-Cloud",
+    "FortiGate Cloud-Native Firewall": "FortiGate-Cloud-Native-Firewall",
+    "FortiGate Cloud-Native Firewall, Console": "FortiGate-Cloud-Native-Firewall-Console",
+    "FortiGate Cloud-Native Firewall, Service": "FortiGate-Cloud-Native-Firewall-Service",
+    "FortiGate Family, 1u": "1u",
+    "FortiGate Family, 2u": "2u",
+    "FortiGate Family, 3u": "3u",
+    "FortiGate Family, 5u": "5u",
+    "FortiGate Family, 6u": "6u",
+    "FortiGate Family, 8u": "8u",
+    "FortiGate Family, Desktop": "FortiGate-Desktop",
+    "FortiGate VM": "FortiGate-VM",
+    "FortiGate VMX Service Manager": "FortiGate-VMX-Service-Manager",
+    "FortiGate-as-a-Service Cloud": "FortiGate-as-a-Service-Cloud",
+    "Managed FortiGate Service": "Managed-FortiGate-Service"
+   },
+   "note": "Use 'FortiGate Family, <size>' for specific appliance form factors, 'FortiGate VM' for virtual, 'FortiGate Cloud' for the cloud management service."
+  },
+  "FortiGSLB": {
+   "primary": "FortiGSLB",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiGSLB.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiGSLB.png",
+   "has_white": true,
+   "variants": {
+    "FortiGSLB Cloud": "FortiGSLB-Cloud"
+   }
+  },
+  "FortiGuard": {
+   "primary": "FortiGuard",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiGuard.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiGuard.png",
+   "has_white": true,
+   "variants": {
+    "FortiGuard AI-Powered Services": "FortiGuard-AI-Powered-Services",
+    "FortiGuard IR Service": "FortiGuard-IR-Service",
+    "FortiGuard Labs": "FortiGuard-Labs",
+    "FortiGuard MDR Service": "FortiGuard-MDR-Service",
+    "FortiGuard Service Bundle": "FortiGuard-Service-Bundle"
+   }
+  },
+  "FortiGuest": {
+   "primary": "FortiGuest",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiGuest.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiGuest.png",
+   "has_white": true
+  },
+  "FortiHSM": {
+   "primary": "FortiHSM",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiHSM.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiHSM.png",
+   "has_white": true
+  },
+  "FortiIdentity": {
+   "primary": "FortiIdentity Cloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiIdentity-Cloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiIdentity-Cloud.png",
+   "has_white": true
+  },
+  "FortiInsight": {
+   "primary": "FortiInsight",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiInsight.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiInsight.png",
+   "has_white": true,
+   "variants": {
+    "FortiInsight Cloud": "FortiInsight-Cloud"
+   }
+  },
+  "FortiIsolator": {
+   "primary": "FortiIsolator",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiIsolator.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiIsolator.png",
+   "has_white": true
+  },
+  "FortiLink": {
+   "primary": "FortiLink",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiLink.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiLink.png",
+   "has_white": true,
+   "variants": {
+    "FortiLink NAC": "FortiLink-NAC"
+   }
+  },
+  "FortiMail": {
+   "primary": "FortiMail",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiMail.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiMail.png",
+   "has_white": true,
+   "variants": {
+    "FortiMail Cloud": "FortiMail-Cloud",
+    "FortiMail Cloud SaaS": "FortiMail-Cloud-SaaS",
+    "FortiMail Workplace Security": "FortiMail-Workplace-%20Security"
+   }
+  },
+  "FortiManagement": {
+   "primary": "FortiManagement-Cloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiManagement-Cloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiManagement-Cloud.png",
+   "has_white": true
+  },
+  "FortiManager": {
+   "primary": "FortiManager",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiManager.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiManager.png",
+   "has_white": true,
+   "variants": {
+    "FortiManager Cloud": "FortiManager-Cloud",
+    "FortiManager-SASE": "FortiManager-SASE",
+    "FortiManager-Secure Networking": "FortiManager-Secure-Networking",
+    "FortiManager-as-a-Service": "FortiManager-as-a-Service"
+   }
+  },
+  "FortiMarketplace": {
+   "primary": "FortiMarketplace",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiMarketplace.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiMarketplace.png",
+   "has_white": true
+  },
+  "FortiMonitor": {
+   "primary": "FortiMonitor",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiMonitor.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiMonitor.png",
+   "has_white": true,
+   "variants": {
+    "FortiMonitor Cloud": "FortiMonitor-Cloud"
+   }
+  },
+  "FortiNAC": {
+   "primary": "FortiNAC",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiNAC.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiNAC.png",
+   "has_white": true
+  },
+  "FortiNDR": {
+   "primary": "FortiNDR",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiNDR.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiNDR.png",
+   "has_white": true,
+   "variants": {
+    "FortiNDR-Cloud": "FortiNDR-Cloud"
+   }
+  },
+  "FortiOS": {
+   "primary": "FortiOS 8.0",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FOS-8.0.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FOS-8.0.png",
+   "has_white": true,
+   "variants": {
+    "FortiOS 5.4": "FOS-5.4",
+    "FortiOS 5.6": "FOS-5.6",
+    "FortiOS 6.0": "FOS-6.0",
+    "FortiOS 6.2": "FOS-6.2",
+    "FortiOS 6.4": "FOS-6.4",
+    "FortiOS 7.0": "FOS-7.0",
+    "FortiOS 7.2": "FOS-7.2",
+    "FortiOS 7.4": "FOS-7.4",
+    "FortiOS 7.6": "FOS-7.6",
+    "FortiOS, Generic": "FortiOS"
+   },
+   "note": "Version-badge icons. Pick the version that matches the content; default is the newest."
+  },
+  "FortiPAM": {
+   "primary": "FortiPAM",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPAM.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPAM.png",
+   "has_white": true,
+   "variants": {
+    "FortiPAM Cloud": "FortiPAM-Cloud"
+   }
+  },
+  "FortiPen": {
+   "primary": "FortiPen Test",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPen-Test.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPen-Test.png",
+   "has_white": true
+  },
+  "FortiPenTest": {
+   "primary": "FortiPenTest Cloud",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPenTest-Cloud.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPenTest-Cloud.png",
+   "has_white": true
+  },
+  "FortiPhish": {
+   "primary": "FortiPhish",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPhish.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPhish.png",
+   "has_white": true
+  },
+  "FortiPoints": {
+   "primary": "platform-FortiPoints",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/platform-FortiPoints.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/platform-FortiPoints.png",
+   "has_white": true
+  },
+  "FortiPortal": {
+   "primary": "FortiPortal",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPortal.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPortal.png",
+   "has_white": true
+  },
+  "FortiPresence": {
+   "primary": "FortiPresence",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiPresence.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiPresence.png",
+   "has_white": true
+  },
+  "FortiProxy": {
+   "primary": "FortiProxy",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiProxy.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiProxy.png",
+   "has_white": true
+  },
+  "FortiRecon": {
+   "primary": "FortiRecon",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiRecon.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiRecon.png",
+   "has_white": true
+  },
+  "FortiRecorder": {
+   "primary": "FortiRecorder",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiRecorder.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiRecorder.png",
+   "has_white": true
+  },
+  "FortiResponder": {
+   "primary": "FortiResponder Service",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiResponder-Service.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiResponder-Service.png",
+   "has_white": true
+  },
+  "FortiRugged": {
+   "primary": "FortiRugged Extender",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiRugged-Extender.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiRugged-Extender.png",
+   "has_white": true
+  },
+  "FortiSandbox": {
+   "primary": "FortiSandbox",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSandbox.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSandbox.png",
+   "has_white": true,
+   "variants": {
+    "FortiSandbox Cloud": "FortiSandbox-Cloud"
+   }
+  },
+  "FortiSASE": {
+   "primary": "FortiSASE",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSASE.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSASE.png",
+   "has_white": true,
+   "variants": {
+    "FortiSASE Cloud": "FortiSASE%20Cloud",
+    "FortiSASE Network": "FortiSASE-Network",
+    "FortiSASE Thin Edge": "FortiSASE-Thin-Edge",
+    "FortiSASE-SIA Cloud": "FortiSASE-SIA-Cloud"
+   }
+  },
+  "FortiSAT": {
+   "primary": "FortiSAT",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSAT.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSAT.png",
+   "has_white": true
+  },
+  "FortiScanner": {
+   "primary": "FortiScanner",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiScanner.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiScanner.png",
+   "has_white": true,
+   "variants": {
+    "FortiScanner-Cloud": "FortiScanner-Cloud"
+   }
+  },
+  "FortiSentry": {
+   "primary": "FortiSentry",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSentry.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSentry.png",
+   "has_white": true
+  },
+  "FortiShield": {
+   "primary": "FortiShield Bot Mitigation",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiShield-Bot-Mitigation.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiShield-Bot-Mitigation.png",
+   "has_white": true
+  },
+  "FortiSIEM": {
+   "primary": "FortiSIEM",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSIEM.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSIEM.png",
+   "has_white": true,
+   "variants": {
+    "FortiSIEM Cloud": "FortiSIEM-Cloud"
+   }
+  },
+  "FortiSOAR": {
+   "primary": "FortiSOAR",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSOAR.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSOAR.png",
+   "has_white": true,
+   "variants": {
+    "FortiSOAR Cloud": "FortiSOAR-Cloud"
+   }
+  },
+  "FortiSOC": {
+   "primary": "FortiSOC",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSOC.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSOC.png",
+   "has_white": true
+  },
+  "FortiSwitch": {
+   "primary": "FortiSwitch",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSwitch.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSwitch.png",
+   "has_white": true,
+   "variants": {
+    "FortiSwitch Manager": "FortiSwitch-Manager",
+    "FortiSwitch Rugged": "FortiSwitch-Rugged"
+   }
+  },
+  "FortiSwitchNMS": {
+   "primary": "FortiSwitchNMS",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiSwitchNMS.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiSwitchNMS.png",
+   "has_white": true
+  },
+  "FortiTelemetry": {
+   "primary": "FortiTelemetry",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiTelemetry.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiTelemetry.png",
+   "has_white": true
+  },
+  "FortiTester": {
+   "primary": "FortiTester",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiTester.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiTester.png",
+   "has_white": true
+  },
+  "FortiTIP": {
+   "primary": "FortiTIP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiTIP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiTIP.png",
+   "has_white": true
+  },
+  "FortiToken": {
+   "primary": "FortiToken",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiToken.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiToken.png",
+   "has_white": true,
+   "variants": {
+    "FortiToken Cloud": "FortiToken-Cloud"
+   }
+  },
+  "FortiTrust": {
+   "primary": "FortiTrust",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiTrust.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiTrust.png",
+   "has_white": true,
+   "variants": {
+    "FortiTrust Identity": "FortiTrust-Identity"
+   }
+  },
+  "FortiView": {
+   "primary": "FortiView",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiView.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiView.png",
+   "has_white": true
+  },
+  "FortiVoice": {
+   "primary": "FortiVoice",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiVoice.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiVoice.png",
+   "has_white": true,
+   "variants": {
+    "FortiVoice Cloud": "FortiVoice-Cloud"
+   }
+  },
+  "FortiWeb": {
+   "primary": "FortiWeb",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiWeb.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiWeb.png",
+   "has_white": true,
+   "variants": {
+    "FortiWeb Cloud": "FortiWeb-Cloud"
+   }
+  },
+  "FortiWiFi": {
+   "primary": "FortiWiFi",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiWiFi.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiWiFi.png",
+   "has_white": true
+  },
+  "FortiXDR": {
+   "primary": "FortiXDR",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiXDR.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiXDR.png",
+   "has_white": true
+  },
+  "FortiZTP": {
+   "primary": "FortiZTP",
+   "svg": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/icons/FortiZTP.svg",
+   "png": "https://raw.githubusercontent.com/jclark1978/fortinet-icons/main/png/FortiZTP.png",
+   "has_white": true
+  }
+ }
+}
